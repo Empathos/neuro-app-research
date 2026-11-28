@@ -876,3 +876,33 @@
 - Query: executive-function sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Platform for neurodivergent teens offering emotional-regulation, sensory-break, calming, mindfulness, and executive-function activities.
+
+### Tailo
+
+- URL: https://tailoapp.com/neurodiversity/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: sensory-regulation
+- Query: executive-function sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Reading, study, and research platform designed for neurodivergent and disabled students, with tools for focus, processing differences, prioritization, and avoiding distraction loops.
+
+### Divergify
+
+- URL: https://divergify.app/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: sensory-regulation
+- Query: executive-function sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Free browser-based neurodivergent support hub offering brain dumps, planning, focus sessions, habits, and structured guidance without requiring installation.
+
+### NuroTok
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: sensory-regulation
+- Query: executive-function sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Sensory-regulation app offering breathing exercises, soothing sounds, a feelings picture board, and tools for reducing screen-related sensory overload.

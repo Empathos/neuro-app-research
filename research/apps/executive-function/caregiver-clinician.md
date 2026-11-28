@@ -774,3 +774,23 @@
 - Query: executive-function caregiver-clinician neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Public knowledge-base page covering executive function, including working memory, inhibition, and cognitive flexibility, with neurodiversity-oriented research resources.
+
+### Digitally Nutritious
+
+- URL: https://digitallynutritious.org/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Clinician-vetted guidance for parents, teachers, and professionals evaluating apps, digital therapeutics, and technology supporting neurodivergent children and executive-function challenges.
+
+### Executive Function Intervention for Children With ASD Combining a Digital App and Parent Coaching
+
+- URL: https://clinicaltrials.gov/study/NCT07376356
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Clinical trial studying a game-based executive-function app combined with online parent coaching for children with autism and their caregivers.

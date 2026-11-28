@@ -558,3 +558,13 @@
 - Query: executive-function daily-living neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: ADHD-focused planner with AI task breakdown, time blocking, calendar synchronization, routines, habits, focus sessions, and app blocking.
+
+### NeuroDivergent_PDA
+
+- URL: https://github.com/chriswilson2020/NeuroDivergent_PDA
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Phone-free personal organizer for the LILYGO T-LoRa Pager, designed around neurodivergent needs and portable daily organization.[3]
