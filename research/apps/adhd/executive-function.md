@@ -1538,3 +1538,13 @@
 - Query: adhd executive-function neurodivergent app research pass 501
 - Found: 2026-11-24
 - Description: Public repository collection featuring ADHD-oriented tools and curated resources, including task breakdown, focus timers, Pomodoro utilities, body-doubling tools, and neurodivergent-friendly productivity projects.
+
+### Ronroo
+
+- URL: https://ronroo.com/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Psychoeducation and cognitive-behavioral coaching app designed to support decision-making, procrastination, self-regulation, and executive functioning.

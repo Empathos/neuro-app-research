@@ -1438,3 +1438,13 @@
 - Query: adhd daily-living neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Neurodivergent-designed support platform focused on helping users understand feelings, manage daily overwhelm, and discover individualized tools; it is not presented as a clinical replacement.
+
+### NeuroNAV
+
+- URL: https://github.com/NeuroN-V/NeuroNAV
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: daily-living
+- Query: adhd daily-living neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Public GitHub project for a neurodiversity support agent intended to turn ADHD-related challenges into actionable strategies for specific tasks.

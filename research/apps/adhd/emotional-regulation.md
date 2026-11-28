@@ -1628,3 +1628,53 @@
 - Query: adhd emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Emotion-awareness and interoception tool for children, adolescents, and adults, including users with ADHD; supports identifying intensity and selecting regulation strategies.
+
+### Lenomir ADHD
+
+- URL: https://peerpush.com/p/lenomir-xdnm
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Emotional-regulation and self-reflection app designed for ADHD, neurodivergent, highly sensitive, and emotionally overwhelmed users.
+
+### Cloudflare Error 502 or 504 Documentation
+
+- URL: https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-502-504/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Official troubleshooting guidance for 502 and 504 errors, including origin connectivity, overload, crashes, timeouts, and network failures.
+
+### MDN 502 Bad Gateway Reference
+
+- URL: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/502
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Developer documentation explaining that HTTP 502 means a gateway or proxy received an invalid response from an upstream server, with network and proxy troubleshooting considerations.
+
+### Azure App Service HTTP 502 and 503 Troubleshooting
+
+- URL: https://learn.microsoft.com/en-us/azure/app-service/troubleshoot-http-502-http-503
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Official Microsoft guidance covering long-running requests, excessive resource usage, application exceptions, monitoring, data collection, and mitigation.
+
+### Amazon CloudFront HTTP 502 Documentation
+
+- URL: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/http-502-bad-gateway.html
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Official AWS documentation describing CloudFront 502 responses caused by failure to connect to or obtain a valid response from the origin.

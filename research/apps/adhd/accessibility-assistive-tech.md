@@ -1208,3 +1208,13 @@
 - Query: adhd accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Official product page for an app that records, transcribes, summarizes, and converts lectures or thoughts into study prompts, with iOS and Android availability.
+
+### Digital Habits: Focus
+
+- URL: https://github.com/digitalhabits
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: accessibility-assistive-tech
+- Query: adhd accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Public GitHub organization featuring an Android accessibility service designed to help people with attention-related conditions, including ADHD, manage their digital environment.

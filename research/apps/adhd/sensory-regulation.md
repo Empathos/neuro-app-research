@@ -1378,3 +1378,13 @@
 - Query: adhd sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Digital slime and ASMR-style sensory play app marketed for calming breaks, focus support, and sensory regulation among autistic and ADHD users.
+
+### Burble  Sensory Regulation App
+
+- URL: https://www.burbleneuro.com/page
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: A software-only sensory-regulation platform for families, schools, and clinics that creates sensory-safe environments on phones, tablets, and televisions.
