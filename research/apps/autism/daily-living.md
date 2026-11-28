@@ -1158,3 +1158,13 @@
 - Query: autism daily-living neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Customizable visual schedule and planner for autistic people, people with ADHD, Down syndrome, and other neurodevelopmental needs.
+
+### MagnusCards
+
+- URL: https://www.magnusmode.com/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: daily-living
+- Query: autism daily-living neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Free digital how-to app providing step-by-step guidance for inclusive and independent home and community living.

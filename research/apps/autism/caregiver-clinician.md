@@ -1268,3 +1268,43 @@
 - Query: autism caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Autism-adapted app-based anxiety-management intervention developed with autistic people and evaluated in a feasibility study.
+
+### KeyAide for Clinicians
+
+- URL: https://www.keyaide.ai/for-clinicians
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Trauma-informed AI companion for caregivers of neurodivergent children, with outreach to developmental pediatricians, therapists, psychologists, and other clinicians for feedback and research conversations.
+
+### AUVIE
+
+- URL: https://www.auvie.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Life-skills platform for neurodivergent children and teens, offering practical tools and clinician-written resources for families and supporting adults.
+
+### ECHO Autism Communities  Tools for Professionals
+
+- URL: https://echoautism.org/resources-search/tools-for-professionals/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Professional resource hub including an autism best-practice clinician support checklist and related tools for improving care.
+
+### Smartautism Smartphone App
+
+- URL: https://mental.jmir.org/2021/9/e27803
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Caregiver-focused smartphone app providing questions and feedback to support parents of children with autism between medical appointments.

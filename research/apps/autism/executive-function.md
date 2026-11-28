@@ -1568,3 +1568,13 @@
 - Query: autism executive-function neurodivergent app research pass 501
 - Found: 2026-11-25
 - Description: Official overview of Brain.fm's functional-audio focus tools and ADHD-oriented settings for sustained attention and productivity support.
+
+### Booost: Executive Function App for ADHD and Autism
+
+- URL: https://www.booosteducation.com/blog/booost-and-executive-function
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: executive-function
+- Query: autism executive-function neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Product page describing an app designed around executive-function needs, including those associated with ADHD, autism, and learning differences.

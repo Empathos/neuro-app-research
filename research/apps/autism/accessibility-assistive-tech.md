@@ -1388,3 +1388,43 @@
 - Query: autism accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Assistive communication app using pictures and text for children and adults with autism, speech difficulties, and related conditions.
+
+### Spoken AAC
+
+- URL: https://spokenaac.com/assistive-tech-for-autism/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: AAC and assistive-technology lead featuring Spoken Tap to Talk and other tools for communication and daily support.
+
+### Assistive Technology for Autism Spectrum Disorder
+
+- URL: https://top5accessibility.com/blog/assistive-technology-for-autism-spectrum-disorder-asd/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Overview of autism assistive technology, including speech-generating devices, adaptive input devices, sensory supports, accessibility overlays, and educational software.
+
+### Assistive Technology and Apps to Support Learners with Autism
+
+- URL: https://www.ldonline.org/ld-topics/assistive-technology/assistive-technology-and-apps-support-learners-autism
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Educational assistive-technology resource covering mobile apps, wearable technology, and an app matrix for learners on the autism spectrum.
+
+### Autism Today: Apps for the Neurodiverse Community
+
+- URL: https://www.autismtoday.com/apps-for-neurodiverse-community/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Publicly curated collection of apps across communication, productivity, emotional wellbeing, sensory regulation, and social connection.

@@ -989,16 +989,6 @@
 - Found: 2026-11-01
 - Description: Task, project, and time-management app designed for ADHD users, using an Eisenhower-method workflow.
 
-### Ignite
-
-- URL: https://github.com/malinfossum/ignite
-- Source: perplexity-sonar
-- Condition: adhd
-- Support category: daily-living
-- Query: adhd daily-living neurodivergent app research pass 502
-- Found: 2026-11-01
-- Description: Open-source, local-first ADHD-friendly task app for capturing thoughts quickly and organizing them later, without accounts or paywalls.
-
 ### The ADHD App
 
 - URL: https://github.com/lenarzjacqueline/The-ADHD-App
