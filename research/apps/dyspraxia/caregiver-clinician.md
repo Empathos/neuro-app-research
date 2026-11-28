@@ -1158,3 +1158,13 @@
 - Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: Life-skills platform for neurodivergent children and teens, with clinician-written articles and practical tools for families and supporting adults.
+
+### Braindiverse
+
+- URL: https://braindiverse.org/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Clinician-led neurodevelopmental training and toolkit platform covering DCD/dyspraxia, with resources for families and professionals, assessment preparation, appointment support, and care-oriented digital tools.

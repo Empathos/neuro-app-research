@@ -768,3 +768,23 @@
 - Query: dyspraxia sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Clinically informed regulation app intended for neurodivergent children, families, and care circles.
+
+### NuroTok: Sensory Regulation
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: iOS app with breathing tools, soothing sounds, a feelings picture board, and features intended to help with sensory overload.
+
+### GoRegulate
+
+- URL: https://play.google.com/store/apps/details?id=ca.goregulate.app&hl=en_US
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Android app for neurodivergent children and care circles, combining communication boards, emotional-regulation tools, fidgets, calm-tool selection, and co-regulation features.
