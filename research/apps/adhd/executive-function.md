@@ -1548,3 +1548,43 @@
 - Query: adhd executive-function neurodivergent app research pass 501
 - Found: 2026-11-28
 - Description: Psychoeducation and cognitive-behavioral coaching app designed to support decision-making, procrastination, self-regulation, and executive functioning.
+
+### ADHD Planner Pro
+
+- URL: https://apps.apple.com/us/app/adhd-planner-pro/id6819716315
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: ADHD-oriented planner with flexible scheduling, daily routines, habit tracking, and a distraction-free design intended to reduce overwhelm.
+
+### ADHD Planner Organizer Planwoo
+
+- URL: https://apps.apple.com/us/app/adhd-planner-organizer-planwoo/id6497716500
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Daily planner and organizer combining task management, habits, notes, lists, and goal-oriented routine support.
+
+### Untangle: ADHD Planner & To-Do
+
+- URL: https://apps.apple.com/us/app/untangle-adhd-planner-to-do/id6793568245
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: iPhone app that helps turn overwhelming tasks into smaller first steps, with an AI assistant for sorting and prioritization.
+
+### ADHD Planner: Mindory
+
+- URL: https://apps.apple.com/us/app/adhd-planner-mindory/id6503987647
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Planner for ADHD and autism-friendly structure, including task breakdown, reminders, habits, stress check-ins, burnout awareness, focus timers, and AI support.

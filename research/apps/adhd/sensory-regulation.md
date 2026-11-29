@@ -1388,3 +1388,33 @@
 - Query: adhd sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-28
 - Description: A software-only sensory-regulation platform for families, schools, and clinics that creates sensory-safe environments on phones, tablets, and televisions.
+
+### ADHD Sensory Regulator
+
+- URL: https://sensory-regulator.vercel.app/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Free web-based tool for identifying sensory profiles and receiving personalized sensory-regulation strategies.
+
+### ADHAPT: An AI Tool for Emotional Regulation
+
+- URL: https://www.csai.io/adhapt-an-ai-tool-for-emotional-regulation/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Research initiative exploring AI-generated visual and sensory environments for ADHD-related emotional dysregulation and sensory overload, with structured participant testing.
+
+### An Empirical Study of a Virtual Self-Regulation Tool for ADHD
+
+- URL: https://dl.acm.org/doi/10.1145/3800424.3800446
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Research publication describing a browser-overlay virtual fidget spinner designed to support attentional and sensory self-regulation during web-based reading.

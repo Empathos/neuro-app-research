@@ -1,9 +1,9 @@
 # Latest Research Run
 
 - Condition: adhd
-- UTC timestamp: 2026-11-28T16:16:00.823020+00:00
-- New findings: 9
-- Rejected dead links: 5
+- UTC timestamp: 2026-11-29T16:28:22.488914+00:00
+- New findings: 7
+- Rejected dead links: 2
 
 ## Support Categories
 
@@ -14,13 +14,13 @@
 
 ### executive-function
 
-- `adhd executive-function neurodivergent app research pass 501`: 1 new finding(s), 2 rejected dead link(s)
-- `adhd executive-function neurodivergent app research pass 502`: 0 new finding(s), 2 rejected dead link(s)
+- `adhd executive-function neurodivergent app research pass 501`: 0 new finding(s), 1 rejected dead link(s)
+- `adhd executive-function neurodivergent app research pass 502`: 4 new finding(s), 1 rejected dead link(s)
 
 ### sensory-regulation
 
-- `adhd sensory-regulation neurodivergent app research pass 501`: 1 new finding(s), 0 rejected dead link(s)
-- `adhd sensory-regulation neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
+- `adhd sensory-regulation neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
+- `adhd sensory-regulation neurodivergent app research pass 502`: 3 new finding(s), 0 rejected dead link(s)
 
 ### education-learning
 
@@ -29,13 +29,13 @@
 
 ### emotional-regulation
 
-- `adhd emotional-regulation neurodivergent app research pass 501`: 1 new finding(s), 0 rejected dead link(s)
-- `adhd emotional-regulation neurodivergent app research pass 502`: 4 new finding(s), 0 rejected dead link(s)
+- `adhd emotional-regulation neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
+- `adhd emotional-regulation neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### daily-living
 
 - `adhd daily-living neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `adhd daily-living neurodivergent app research pass 502`: 1 new finding(s), 1 rejected dead link(s)
+- `adhd daily-living neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### caregiver-clinician
 
@@ -45,5 +45,5 @@
 ### accessibility-assistive-tech
 
 - `adhd accessibility-assistive-tech neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `adhd accessibility-assistive-tech neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
+- `adhd accessibility-assistive-tech neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
