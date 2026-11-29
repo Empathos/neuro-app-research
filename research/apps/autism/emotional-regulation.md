@@ -1208,3 +1208,13 @@
 - Query: autism emotional-regulation neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Visual, parent-guided app for children to identify emotions, connect feelings with body needs, express needs through AAC-style tiles, and practice calming communication.
+
+### Verenigma for Autism
+
+- URL: https://www.verenigma.com/for-autism
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Emotional-regulation app for autistic and AuDHD users that uses affect labeling and voice recordings to support emotional insight, communication, and meltdown reduction.

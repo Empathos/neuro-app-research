@@ -1308,3 +1308,23 @@
 - Query: autism caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Caregiver-focused smartphone app providing questions and feedback to support parents of children with autism between medical appointments.
+
+### Leveraging Feedback From Autistic Adults to Develop an App to Access Healthcare Services
+
+- URL: https://link.springer.com/content/pdf/10.1007/s10882-025-10017-9.pdf
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Co-design research for an autistic-adult healthcare-access app, including neurodivergent-affirming provider filters, accommodations support, healthcare information, and appointment resources.
+
+### Infrastructuring Neurodiversity Publics: Co-Design of an App
+
+- URL: https://sjdr.se/articles/10.16993/sjdr.1138
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Participatory-action-research study exploring co-design of an application involving autistic people and neurodiversity-oriented public support.

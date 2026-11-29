@@ -1168,3 +1168,23 @@
 - Query: autism daily-living neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Free digital how-to app providing step-by-step guidance for inclusive and independent home and community living.
+
+### Thruday on the App Store
+
+- URL: https://apps.apple.com/us/app/thruday/id1645552771?platform=ipad
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: daily-living
+- Query: autism daily-living neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Assistive routine-building and daily-planning app with reminders, mood tracking, collaborative support, and resources for autism, ADHD, epilepsy, and related needs.
+
+### Goblin Tools: Not Boring Habits
+
+- URL: https://apps.apple.com/us/app/goblin-tools-not-boring-habits/id6462700951
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: daily-living
+- Query: autism daily-living neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Neurodivergent-focused iOS organizer for planning, task management, habits, ADHD support, anxiety, and executive-function challenges.

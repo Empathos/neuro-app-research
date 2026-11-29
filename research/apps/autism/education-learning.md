@@ -1578,3 +1578,13 @@
 - Query: autism education-learning neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Reading-support app offering multiple reading modes and AI study tools for ADHD, dyslexia, and neurodivergent readers.
+
+### Educational Apps for Neurodivergent Learners
+
+- URL: https://www.neuronavigation.org/post/top-10-educational-apps-for-neurodivergent-learners
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Public overview of educational apps supporting neurodivergent learners, including speech and language development, visual time management, and structured routines.

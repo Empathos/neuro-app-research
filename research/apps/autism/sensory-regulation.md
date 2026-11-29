@@ -1338,3 +1338,13 @@
 - Query: autism sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: Clinically informed Android app for neurodivergent children, families, and care circles, combining communication boards, regulation tools, movement breaks, and co-regulation features.
+
+### Sensory Regulation Tools
+
+- URL: https://neuroinclusiveessentials.com/collections/sensory-regulation-tools
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Public collection of sensory-regulation tools for neuroinclusive support, offering product leads relevant to tactile, proprioceptive, and calming needs.
