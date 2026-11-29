@@ -1168,3 +1168,23 @@
 - Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Clinician-led neurodevelopmental training and toolkit platform covering DCD/dyspraxia, with resources for families and professionals, assessment preparation, appointment support, and care-oriented digital tools.
+
+### NCCL-Research Noggin
+
+- URL: https://github.com/NCCL-Research/Noggin
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Open-source adaptive learning platform intended to make education more accessible and personalized for neurodivergent children.
+
+### neuroguia
+
+- URL: https://github.com/CrisLavalley/neuroguia
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Public repository for supervised conversational support in neurodivergent contexts, designed for users, caregivers, families, and educators.

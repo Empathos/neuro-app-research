@@ -708,3 +708,43 @@
 - Query: dyspraxia emotional-regulation neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: App for tracking and regulating emotions, energy, focus, and sensory balance, designed for neurodivergent and highly sensitive people.
+
+### CoRegulate
+
+- URL: https://coregulateadhd.com/about
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Neurodivergent-focused emotional-regulation app offering guided tools and techniques described as grounded in therapeutic practice.
+
+### The Feelings Wheel
+
+- URL: https://apps.apple.com/us/app/the-feelings-wheel/id6756626873
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Interactive visual feelings wheel for emotion identification, guided reflection, longitudinal analytics, and optional AI insights; positioned for neurodivergent users and therapy-related reflection.
+
+### Narrative Review of Digital Health Interventions for Emotion Regulation in ADHD
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11907170/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Open-access review identifying promising approaches for emotion-regulation digital health interventions and noting limited direct evidence for existing adolescent ADHD apps.
+
+### Navigating Neurodivergence with AI Chatbots
+
+- URL: https://dl.acm.org/doi/10.1145/3772318.3791334
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Research lead examining neurodivergent peoples use of AI chatbots for emotional regulation, working memory, communication, planning, education, and self-motivation, with discussion extending to dyspraxia.

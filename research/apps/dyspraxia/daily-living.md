@@ -748,3 +748,13 @@
 - Query: dyspraxia daily-living neurodivergent app research pass 501
 - Found: 2026-11-25
 - Description: Low-stimulation companion for neurodivergent teens and adults, aimed at navigating overwhelming tasks and challenging social situations.
+
+### Mind Minder: Daily Support
+
+- URL: https://apps.apple.com/us/app/mind-minder-daily-support/id6800337114
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Cognitive-access assistant for neurodivergent adults, supporting task starts, overload recovery, change planning, social situations, and self-advocacy.
