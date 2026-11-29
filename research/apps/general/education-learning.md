@@ -1468,3 +1468,23 @@
 - Query: general education-learning neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: A game-based adaptive-learning platform for neurodivergent learners, focused on communication, reading, regulation skills, structured challenges, and progress tracking.
+
+### NeuroBridgeEDU
+
+- URL: https://www.neurobridgeedu.eu/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Education-focused AI tools providing on-device lecture transcription, adaptive summaries, source-linked questions, and dictation for neurodivergent and multilingual learners.[2]
+
+### Noggin
+
+- URL: https://github.com/Noggin-Labs/Noggin/blob/main/README.md
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Open-source adaptive learning platform designed with neurodivergent learners in mind, particularly children needing flexible and individualized educational experiences.[3]

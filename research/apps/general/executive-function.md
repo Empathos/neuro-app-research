@@ -1248,3 +1248,23 @@
 - Query: general executive-function neurodivergent app research pass 501
 - Found: 2026-11-27
 - Description: Productivity app designed as external executive-function support for ADHD and neurodivergent users.
+
+### HYYPA Focus
+
+- URL: https://www.hyypa.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: executive-function
+- Query: general executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Neurodivergent productivity app focused on selecting top priorities, matching tasks to energy levels, and using focus timers.
+
+### WhisperPlan
+
+- URL: https://www.whisperplan.app/productivity-for-neurodivergent
+- Source: perplexity-sonar
+- Condition: general
+- Support category: executive-function
+- Query: general executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: iOS productivity app intended to reduce executive-function demands through flexible, neurodiversity-affirming planning.

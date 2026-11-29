@@ -868,3 +868,13 @@
 - Query: general emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: ADHD-oriented emotional-regulation app offering therapeutic tools, guided meditations, and techniques tailored for neurodivergent needs.
+
+### Lenomir ADHD
+
+- URL: https://peerpush.com/p/lenomir-xdnm
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: An emotional-regulation and self-reflection app designed for ADHD, neurodivergent, highly sensitive, and emotionally overwhelmed users.

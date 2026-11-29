@@ -1088,3 +1088,13 @@
 - Query: general sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Open-source nervous-system regulation app with breathing, grounding, bilateral stimulation, HRV biofeedback, somatic tools, and a privacy-focused design.[10]
+
+### NuroTok: Sensory Regulation
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Sensory-regulation app intended for people sensitive to visual, sound, or emotional triggers, including neurodivergent users.[5]

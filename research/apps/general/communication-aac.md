@@ -1628,3 +1628,23 @@
 - Query: general communication-aac neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: iOS AAC app with customizable buttons, AI-assisted sentence suggestions, emotion-management tools, and learning features for non-speaking and neurodivergent children.[8]
+
+### ComuniCAA
+
+- URL: https://github.com/k0m1d3v/CAA-Communication
+- Source: perplexity-sonar
+- Condition: general
+- Support category: communication-aac
+- Query: general communication-aac neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Free, open-source web AAC application designed for people with verbal difficulties, using pictograms and symbols for communication.[4]
+
+### Unity AAC
+
+- URL: https://apps.apple.com/us/app/unity-aac/id6636497000
+- Source: perplexity-sonar
+- Condition: general
+- Support category: communication-aac
+- Query: general communication-aac neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Research-based Minspeak AAC vocabulary app intended for users with varied communication needs, including autism, apraxia, cerebral palsy, and related conditions.[2]
