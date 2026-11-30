@@ -518,3 +518,13 @@
 - Query: tourette emotional-regulation neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Emotion, energy, and focus tracker designed for neurodivergent and hypersensitive people, with tools intended to support self-awareness and regulation.
+
+### SHIFT - Regulate & Reset
+
+- URL: https://apps.apple.com/za/app/shift-regulate-reset/id6759524862
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: emotional-regulation
+- Query: tourette emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Crisis-regulation tool designed for ADHD, autistic, and neurodivergent users, with several modes for responding to overwhelm and dysregulation.

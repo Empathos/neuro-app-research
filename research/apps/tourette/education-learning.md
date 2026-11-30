@@ -1028,3 +1028,13 @@
 - Query: tourette education-learning neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Online tutoring platform for neurodivergent students, explicitly including learners with Tourette syndrome, with customizable remote learning environments.
+
+### Tourette Syndrome - Understanding Neurodiversity
+
+- URL: https://www.understandingneurodiversity.org/conditions/tourette
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Public educational resource offering a Tourette syndrome overview, printable profile, family handout, and workplace accommodations checklist.
