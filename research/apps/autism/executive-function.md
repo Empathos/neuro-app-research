@@ -1578,3 +1578,13 @@
 - Query: autism executive-function neurodivergent app research pass 501
 - Found: 2026-11-28
 - Description: Product page describing an app designed around executive-function needs, including those associated with ADHD, autism, and learning differences.
+
+### Get Ready with Me
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: executive-function
+- Query: autism executive-function neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Android app focused on executive functioning for neurodivergent teens and adults, including users with ADHD, autism, AuDHD, anxiety, and twice-exceptionality.[7]

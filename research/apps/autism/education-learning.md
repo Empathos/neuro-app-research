@@ -1588,3 +1588,23 @@
 - Query: autism education-learning neurodivergent app research pass 501
 - Found: 2026-11-29
 - Description: Public overview of educational apps supporting neurodivergent learners, including speech and language development, visual time management, and structured routines.
+
+### Autism Learning / Calm Learning Hub
+
+- URL: https://github.com/prawalpokharel/Autism-learning
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research and demonstration repository for an AI-assisted, structured, sensory-aware learning system intended to improve accessibility for autistic learners.
+
+### Neurodivergent Minds
+
+- URL: https://neurodivergentminds.com/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Resource hub for families, educators, and professionals offering evidence-informed neurodivergent learning tools, worksheets, coaching materials, and the PDA-friendly Back on Track app.

@@ -1348,3 +1348,23 @@
 - Query: autism sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-29
 - Description: Public collection of sensory-regulation tools for neuroinclusive support, offering product leads relevant to tactile, proprioceptive, and calming needs.
+
+### NeuroNest - SEND
+
+- URL: https://play.google.com/store/apps/details?id=com.neuronest.send&pcampaignid=web_share
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Google Play app offering breathing exercises, grounding prompts, fidget animations, visual timers, and sensory-filtered venue discovery for neurodivergent people and supporters.
+
+### NuroTok
+
+- URL: https://nurotok.co.uk/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Sensory regulation and digital-wellbeing app designed with neurodivergent adults in mind to help users control sensory input and pause when screens become overwhelming.

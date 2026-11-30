@@ -1428,3 +1428,13 @@
 - Query: autism accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Publicly curated collection of apps across communication, productivity, emotional wellbeing, sensory regulation, and social connection.
+
+### Voiceitt
+
+- URL: https://voiceitt.com
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Speech-recognition technology intended to make speech differences easier for other people and voice interfaces to understand.

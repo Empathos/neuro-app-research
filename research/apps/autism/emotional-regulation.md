@@ -1218,3 +1218,23 @@
 - Query: autism emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Emotional-regulation app for autistic and AuDHD users that uses affect labeling and voice recordings to support emotional insight, communication, and meltdown reduction.
+
+### KeepCalm Digital Mental Health Application
+
+- URL: https://pubmed.ncbi.nlm.nih.gov/39441712/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research-backed digital mental-health application co-developed for children on the autism spectrum, combining wearable biosensing with support for emotion regulation.
+
+### Stress Autism Mate App Study
+
+- URL: https://pubmed.ncbi.nlm.nih.gov/40917248/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research record for the Stress Autism Mate app, which supports stress recognition, structured self-monitoring, personalized coping suggestions, and self-regulation among autistic adults.

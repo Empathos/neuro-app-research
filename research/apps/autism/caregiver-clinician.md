@@ -1328,3 +1328,33 @@
 - Query: autism caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Participatory-action-research study exploring co-design of an application involving autistic people and neurodiversity-oriented public support.
+
+### PowerSpeak
+
+- URL: https://www.powerspeak.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: AAC app for autistic and nonspeaking users with dedicated SLP and caregiver tools for vocabulary management, usage review, and communication goals.[4]
+
+### Seva
+
+- URL: https://myseva.ai/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: AI care-coordination app for autism and ADHD that connects information from home, school, therapy, and clinical settings while controlling access for collaborators.[9]
+
+### GeniAuti
+
+- URL: https://dl.acm.org/doi/pdf/10.1145/3512939?download=true
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Caregiver behavior-tracking system designed to support systematic recording and data-informed discussions with clinical experts.
