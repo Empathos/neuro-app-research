@@ -1198,3 +1198,13 @@
 - Query: dyspraxia education-learning neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: Official educator guidance describing accessible learning features including audio instructions, visuals, drawing and writing tools, and interactive touch-based activities.
+
+### DysAcademy
+
+- URL: https://apps.apple.com/us/app/dysacademy/id6772259770
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: education-learning
+- Query: dyspraxia education-learning neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Educational app for children, parents, teachers, and professionals covering dyslexia, dyscalculia, dysgraphia, dyspraxia, ADHD, and other specific learning difficulties.

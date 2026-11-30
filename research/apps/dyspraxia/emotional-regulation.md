@@ -1,14 +1,4 @@
 
-### 8gi-foundation/8gentjr
-
-- URL: https://github.com/8gi-foundation/8gentjr
-- Source: github-search
-- Condition: dyspraxia
-- Support category: emotional-regulation
-- Query: dyspraxia emotional regulation app
-- Found: 2026-06-19
-- Description: 8gent Jr - Personalised AI OS for neurodivergent children. Free forever.
-
 ### psychological-safety-yogis/awesome-neurodiversity-II
 
 - URL: https://github.com/psychological-safety-yogis/awesome-neurodiversity-II
@@ -748,3 +738,13 @@
 - Query: dyspraxia emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Research lead examining neurodivergent peoples use of AI chatbots for emotional regulation, working memory, communication, planning, education, and self-motivation, with discussion extending to dyspraxia.
+
+### SHIFT - Regulate & Reset
+
+- URL: https://apps.apple.com/za/app/shift-regulate-reset/id6759524862
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Crisis-regulation tool for ADHD, autistic, and other neurodivergent users, with modes for spiraling, shutdown, sensory overload, and related states.

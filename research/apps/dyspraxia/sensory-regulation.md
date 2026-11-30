@@ -788,3 +788,33 @@
 - Query: dyspraxia sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-28
 - Description: Android app for neurodivergent children and care circles, combining communication boards, emotional-regulation tools, fidgets, calm-tool selection, and co-regulation features.
+
+### NuroTok: Sensory Regulation App
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Sensory-regulation app for iPhone and Android designed for people sensitive to visual, sound, or emotional triggers, including neurodivergent users.
+
+### Burble
+
+- URL: https://www.burbleneuro.com/page
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Software-only sensory-regulation tool for families, schools, and clinics that uses calming visual and audio experiences on existing screens.
+
+### NuroTok
+
+- URL: https://nurotok.co.uk/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Sensory-regulation and digital-wellbeing app designed with neurodivergent adults in mind, offering user control over sensory input.

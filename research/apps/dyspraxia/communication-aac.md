@@ -1528,3 +1528,13 @@
 - Query: dyspraxia communication-aac neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: Picture-based AAC app with customizable photo tiles, visual schedules, First/Then sequences, large touch targets, screen-reader labels, high contrast, and dark mode.
+
+### Developmental Coordination Disorder AAC-Q Research
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12651524/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research article evaluating the AAC-Q-ES, a self-report measure of daily functional difficulties related to developmental coordination disorder and dyspraxia.
