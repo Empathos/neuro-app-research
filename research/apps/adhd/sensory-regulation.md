@@ -1418,3 +1418,53 @@
 - Query: adhd sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Research publication describing a browser-overlay virtual fidget spinner designed to support attentional and sensory self-regulation during web-based reading.
+
+### SenseSoothe
+
+- URL: https://sensesoothe.app/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: A digital sensory toolkit with eight fidget interactions, optional haptic feedback and sounds, and a distraction-free design; built by someone with ADHD.
+
+### SenseSoothe  App Store
+
+- URL: https://apps.apple.com/us/app/sensesoothe/id6758260279
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: iPhone sensory-fidget app with tactile interactions, haptics, click sounds, light and dark themes, and no accounts, ads, or tracking.
+
+### Stuck: ADHD Energy Toolkit
+
+- URL: https://apps.apple.com/us/app/stuck-adhd-energy-toolkit/id6760963969
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: An iPhone ADHD toolkit featuring check-ins, breathing exercises, sensory cooldowns, stop alarms, and task-boundary tools.
+
+### NuroTok: Sensory Regulation
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: An iPhone sensory-regulation app intended for neurodivergent people and others sensitive to visual, sound, or emotional triggers.
+
+### Effect of a Sensory Diet Smartphone Application on ADHD Symptoms
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10448459/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Open-access feasibility study of a sensory-diet smartphone application for children with ADHD; the app included 105 animated sensory exercises and educational content.

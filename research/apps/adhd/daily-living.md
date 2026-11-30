@@ -1448,3 +1448,23 @@
 - Query: adhd daily-living neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Public GitHub project for a neurodiversity support agent intended to turn ADHD-related challenges into actionable strategies for specific tasks.
+
+### ADHD Easy-Do  Apple App Store
+
+- URL: https://apps.apple.com/ag/app/adhd-easy-do-adhd-planner/id6476637209
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: daily-living
+- Query: adhd daily-living neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Official iOS listing for a flexible ADHD and neurodivergent planner focused on daily-life organization, task management, and reducing overwhelm.
+
+### ADHD Easy-Do Your ADHD Planner  Apple App Store
+
+- URL: https://apps.apple.com/ag/app/adhd-easy-do-your-adhd-planner/id6476637209
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: daily-living
+- Query: adhd daily-living neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Official iOS listing for a flexible ADHD and neurodivergent planning system focused on everyday organization and task management.

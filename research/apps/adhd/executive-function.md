@@ -1588,3 +1588,13 @@
 - Query: adhd executive-function neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Planner for ADHD and autism-friendly structure, including task breakdown, reminders, habits, stress check-ins, burnout awareness, focus timers, and AI support.
+
+### Get Ready with Me
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Executive-function app for neurodivergent teens and adults that breaks routines into steps and supports transitions.

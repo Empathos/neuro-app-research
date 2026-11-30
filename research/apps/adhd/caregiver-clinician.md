@@ -1178,3 +1178,23 @@
 - Query: adhd caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Family organization app for neurodivergent children, including ADHD, with provider directories, therapist resources, mood and wellbeing tracking, and special-education coordination.
+
+### NSF Award 2335539: Caregiver-Centered ADHD App
+
+- URL: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335539
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: caregiver-clinician
+- Query: adhd caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Official NSF record describing a caregiver-centered pediatric ADHD mobile app, AI coaching intervention, co-design, clinician guidance, and proof-of-concept research.[4]
+
+### Clinician-Focused Connected Health Requirements Gathering for ADHD
+
+- URL: https://formative.jmir.org/2025/1/e53617
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: caregiver-clinician
+- Query: adhd caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Research lead on connected ADHD health systems involving caregivers, clinicians, patient-facing apps, caregiver feedback, and clinician support portals.[5]

@@ -1758,3 +1758,23 @@
 - Query: adhd education-learning neurodivergent app research pass 501
 - Found: 2026-11-27
 - Description: Revision app that converts notes into flashcards and creates responsive study schedules for ADHD and dyslexic learners using active recall and spaced repetition.
+
+### Noggin  Adaptive Learning Platform for Neurodivergent Children
+
+- URL: https://github.com/NCCL-Research/Noggin
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Open-source adaptive learning platform designed to make education more accessible, engaging, and personalized for neurodivergent children.
+
+### Accruva  ADHD Reading App
+
+- URL: https://apps.apple.com/lu/app/accruva-adhd-reading-app/id6777124533
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Reading and study app offering multiple reading modes for ADHD, dyslexia, and other neurodivergent users, with built-in AI study and accessibility tools.
