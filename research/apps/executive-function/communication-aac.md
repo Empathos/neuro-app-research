@@ -1128,3 +1128,23 @@
 - Query: executive-function communication-aac neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Externalized executive-function support for neurodivergent adults, including reminders and assistance with appointments, bills, and intended tasks.
+
+### AssistiveWare Learning Service
+
+- URL: https://www.assistiveware.com/products/assistiveware-learning-service
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Official service combining AAC-based communication, literacy, visual supports, and executive-function tools; Micalo specifically supports working memory and executive functioning.
+
+### AutLife Apps Guide
+
+- URL: https://www.autastic.com/apps-for-your-autlife/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Public guide to apps supporting autistic users across social communication, sensory processing, and executive functioning, including AAC options such as Flip Writer AAC and Proloquo2Go.

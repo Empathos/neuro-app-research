@@ -1178,3 +1178,23 @@
 - Query: executive-function education-learning neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Educational and transition-support planning tool for students with ADHD, autism, or learning disabilities, including young adults building independence.
+
+### Booost Education
+
+- URL: https://www.booosteducation.com/blog/booost-and-executive-function
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: education-learning
+- Query: executive-function education-learning neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Educational resource and support lead focused on executive-function skills such as planning, prioritizing, task initiation, and follow-through for ADHD and autistic users.
+
+### Tiimo Visual Daily Planner
+
+- URL: https://apps.apple.com/om/app/tiimo-visual-daily-planner/id1480220328
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: education-learning
+- Query: executive-function education-learning neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Visual planning and learning app for diverse cognitive profiles, with executive-function support and bite-sized neuroinclusion courses.

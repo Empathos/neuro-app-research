@@ -1258,3 +1258,53 @@
 - Query: executive-function accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-26
 - Description: Accessible productivity and learning software with built-in accessibility, visual enhancements, simplified navigation, and assistive-technology support.
+
+### Supporting Executive Functioning with Goblin Tools
+
+- URL: https://athelpdesk.org/supporting-executive-functioning-with-goblin-tools/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: accessibility-assistive-tech
+- Query: executive-function accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Assistive-technology overview of Goblin Tools, describing uses for planning, organization, task completion, communication, learning, and executive-function support.
+
+### Thruday: Visual Daily Planner
+
+- URL: https://apps.apple.com/no/app/thruday-visual-daily-planner/id1645552771
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: accessibility-assistive-tech
+- Query: executive-function accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Visual planner for ADHD, autism, and AuDHD with routines, task breakdown, reminders, priority planning, mood tracking, and executive-function support. Accessibility features include larger text, dark interface, sufficient contrast, and non-color differentiation.
+
+### ADHD Planner: Mindory
+
+- URL: https://apps.apple.com/us/app/adhd-planner-mindory/id6503987647
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: accessibility-assistive-tech
+- Query: executive-function accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: ADHD- and autism-friendly planner with task prioritization, reminders, routines, habit tracking, focus timers, calendar sync, stress tracking, and task decomposition. Accessibility features include dark interface, sufficient contrast, and non-color differentiation.
+
+### Thruday App: Daily Planner for ADHD/Autism
+
+- URL: https://apps.apple.com/gr/app/thruday/id1645552771
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: accessibility-assistive-tech
+- Query: executive-function accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Daily planner designed for executive-function challenges, forgetfulness, emotional regulation, ADHD, autism, dyspraxia, and related needs. Supports larger text, dark interface, sufficient contrast, and distinguishing information without color alone.
+
+### Cadence: ADHD Day Planner
+
+- URL: https://apps.apple.com/pk/app/cadence-adhd-day-planner/id6763664340
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: accessibility-assistive-tech
+- Query: executive-function accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Day-planning app built for ADHD, autism, AuDHD, and other neurodivergent or overwhelmed users, with routines and focus support.

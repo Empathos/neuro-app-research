@@ -906,3 +906,13 @@
 - Query: executive-function sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Sensory-regulation app offering breathing exercises, soothing sounds, a feelings picture board, and tools for reducing screen-related sensory overload.
+
+### NuroTok
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: sensory-regulation
+- Query: executive-function sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Sensory-regulation and digital-wellbeing app offering breathing tools, soothing sounds, content filtering, and gentle limits for social-media apps.

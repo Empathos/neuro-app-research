@@ -908,3 +908,33 @@
 - Query: executive-function executive-function neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Productivity app positioned as an external executive function for ADHD and neurodivergent users.
+
+### Get Ready with Me
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Android executive-function support app for neurodivergent teens and adults, including users with ADHD, autism, AuDHD, and anxiety.
+
+### Diverge  Productivity for Neurodivergent Minds
+
+- URL: https://www.getdiverge.com/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Productivity tool for capturing thoughts, organizing tasks by energy level, and reducing friction for neurodivergent users.
+
+### WhisperPlan
+
+- URL: https://www.whisperplan.app/productivity-for-neurodivergent
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: iOS productivity app designed around variable capacity, flexible planning, and reduced executive-function demands.
