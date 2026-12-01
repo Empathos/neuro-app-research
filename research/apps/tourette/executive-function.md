@@ -1088,3 +1088,13 @@
 - Query: tourette executive-function neurodivergent app research pass 501
 - Found: 2026-11-27
 - Description: Research lead on adults with ADHD using conversational AI for planning, task initiation, communication support, executive function, and emotional regulation.
+
+### Get Ready with Me
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: executive-function
+- Query: tourette executive-function neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Google Play app for neurodivergent teens and adults that breaks routines into smaller steps, supports transitions, and assists with daily executive functioning.

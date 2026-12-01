@@ -779,3 +779,33 @@
 - Query: tourette sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-27
 - Description: An official research-support page covering Tourette syndrome and tic-disorder research funding, investigators, and treatment-development efforts.
+
+### NuroTok: Sensory Regulation
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: sensory-regulation
+- Query: tourette sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: A sensory-overload regulation app offering breathing tools, soothing sounds, a feelings board, content filtering, and gentle limits for distracting apps.
+
+### NuroTok on the App Store
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: sensory-regulation
+- Query: tourette sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Official iOS listing for NuroTok, with calm tools for sensory overload, including breathing, soothing sounds, and a visual feelings board.
+
+### Burble
+
+- URL: https://www.burbleneuro.com/page
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: sensory-regulation
+- Query: tourette sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: A software-based sensory-regulation tool designed for families, schools, and clinics, using sensory-safe environments on phones, tablets, and televisions.

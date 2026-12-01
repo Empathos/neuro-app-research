@@ -1038,3 +1038,33 @@
 - Query: tourette education-learning neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Public educational resource offering a Tourette syndrome overview, printable profile, family handout, and workplace accommodations checklist.
+
+### Neurodivergence Resource Bank - ALDinHE
+
+- URL: https://aldinhe.ac.uk/resource-bank/neurodivergence/
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Higher-education resource bank with awareness materials and teaching-practice resources, including Tourette-related content.
+
+### Understanding Tourette Syndrome - Neurodivergence Wales
+
+- URL: https://neurodivergencewales.org/en/resources/elearning/tourettes-action-understanding-tourette-syndrome-module/
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Public e-learning and education resources explaining Tourette syndrome, its effects on learners, and barriers in educational settings.
+
+### Effects of a Board Game on Tic Management and Psychosocial Functioning in Adolescents With Tourette Syndrome
+
+- URL: https://games.jmir.org/2025/1/e76208
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Research study evaluating a serious psychoeducational board game for tic management, social adjustment, mental health, and adolescent learning.

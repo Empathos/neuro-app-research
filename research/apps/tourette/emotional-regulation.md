@@ -528,3 +528,23 @@
 - Query: tourette emotional-regulation neurodivergent app research pass 501
 - Found: 2026-11-30
 - Description: Crisis-regulation tool designed for ADHD, autistic, and neurodivergent users, with several modes for responding to overwhelm and dysregulation.
+
+### Therapist-guided, mobile app-assisted behavioural treatment for chronic tic disorders
+
+- URL: https://pure.au.dk/portal/en/publications/therapist-guided-mobile-app-assisted-behavioural-treatment-for-ch/
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: emotional-regulation
+- Query: tourette emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Pilot randomized controlled trial examining therapist-guided mobile app treatment for children and adolescents with chronic tic disorders.
+
+### Digital-Supported Delivery of Behavioural Therapy for Patients with Tic Disorders
+
+- URL: https://psycnet.apa.org/doi/10.3390/brainsci16050453
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: emotional-regulation
+- Query: tourette emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Narrative review covering digital and telehealth delivery of CBIT, habit-reversal training, exposure-based treatment, and app-supported tic interventions.

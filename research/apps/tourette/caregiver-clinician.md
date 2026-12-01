@@ -1128,3 +1128,23 @@
 - Query: tourette caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Open-access review of digital health approaches in Tourette syndrome, including monitoring systems, caregiver alerts, clinician-facing care pathways, and research limitations.
+
+### Daybook
+
+- URL: https://github.com/ellynkeith/daybook
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: caregiver-clinician
+- Query: tourette caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Public caregiver symptom-logging web app for behavior, sleep, medications, and related patterns, with shared access for caregivers and optional clinician read-only access.[4]
+
+### NeuroguIA
+
+- URL: https://github.com/CrisLavalley/neuroguia
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: caregiver-clinician
+- Query: tourette caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Open-source conversational AI project focused on socioemotional and functional support in neurodivergent contexts for users, caregivers, families, and educators.[5]
