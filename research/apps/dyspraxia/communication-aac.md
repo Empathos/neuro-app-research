@@ -1538,3 +1538,53 @@
 - Query: dyspraxia communication-aac neurodivergent app research pass 501
 - Found: 2026-11-30
 - Description: Research article evaluating the AAC-Q-ES, a self-report measure of daily functional difficulties related to developmental coordination disorder and dyspraxia.
+
+### Augmentative and Alternative Communication in Autism Spectrum Disorder
+
+- URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11148795
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open-access case study examining iPad-based communication support, including word prediction and completion tools for streamlining written communication.
+
+### Augmentative and Alternative Communication
+
+- URL: https://en.wikipedia.org/wiki/Augmentative_and_alternative_communication
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Public overview of AAC methods, including communication boards, speech-generating devices, and multimodal support relevant to developmental verbal dyspraxia.
+
+### Make a Choice - AAC Buttons
+
+- URL: https://apps.apple.com/za/app/make-a-choice-aac-buttons/id1295966224
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: AAC choice-board app developed with speech-pathology input; supports customizable two- or four-button boards, images, text, recorded voices, and spoken output. The listing specifically identifies dyspraxia as a use case.
+
+### Autismappar Live App
+
+- URL: https://yeager.github.io/autismapps
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Publicly accessible live version of the open-source Autismappar collection, providing browser-based AAC and learning tools for neurodevelopmental and speech-language support.
+
+### Assistive Technology for Communication Impairments
+
+- URL: https://accesspress.org/assistive-technology-for-communication-impairments/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Public assistive-technology overview covering AAC systems and ETRAN, a communication method designed for people with speech disorders such as dyspraxia.

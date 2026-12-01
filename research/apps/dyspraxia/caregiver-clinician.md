@@ -1178,3 +1178,43 @@
 - Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Public repository for supervised conversational support in neurodivergent contexts, designed for users, caregivers, families, and educators.
+
+### ChatNeuroMD
+
+- URL: https://play.google.com/store/apps/details?id=com.base6a14ed9626dd0fe022fc30ae.app
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Android app for parents, educators, and clinicians featuring screening questionnaires for dyspraxia and related conditions, saved results, educational resources, and a clinician dashboard.
+
+### CLAWrity
+
+- URL: https://github.com/SudheerNaraharisetty/CLAWrity
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open-source neurodivergent-support skill offering body doubling, task decomposition, transition help, sensory breaks, social scripting, and celebration modes.
+
+### KeyAide for Clinicians
+
+- URL: https://www.keyaide.ai/for-clinicians
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Clinician-oriented resource for recommending practical, trauma-informed support to caregivers of neurodivergent children.
+
+### Health Innovation East Digital Health Hub: iRise and Raise
+
+- URL: https://healthinnovationeast.co.uk/health-innovation-east-digital-health-hub-launches-third-cohort-to-drive-app-innovation/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Digital-health innovation lead for parents and caregivers of neurodivergent children, combining evidence-informed tools, resilience strategies, emotional regulation support, and clinician insights.
