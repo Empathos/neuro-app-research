@@ -1368,3 +1368,33 @@
 - Query: autism sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-30
 - Description: Sensory regulation and digital-wellbeing app designed with neurodivergent adults in mind to help users control sensory input and pause when screens become overwhelming.
+
+### PY-GAMEE
+
+- URL: https://github.com/KHUSHITYAGII/PY-GAMEE
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open-source PyGame project designed as an autism-friendly interactive educational game, including features intended to support emotional regulation.
+
+### Neurodiversity Tools & Products
+
+- URL: https://neurodiversepeople.com/tools.html
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Curated resource page covering sensory-regulation supports such as noise reduction, sound masking, weighted blankets, and related autism and ADHD tools.
+
+### Sensory Regulation Worksheet
+
+- URL: https://therapistassist.app/resources/sensory-regulation-worksheet
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Printable sensory-regulation worksheet for tracking sensory needs and supporting structured reflection, with relevance to autism and ADHD contexts.

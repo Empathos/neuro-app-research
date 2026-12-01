@@ -1538,3 +1538,23 @@
 - Query: autism communication-aac neurodivergent app research pass 501
 - Found: 2026-11-26
 - Description: Research-based Minspeak vocabulary system offering a scalable AAC platform from early communication through complex language, powered by PRC-Saltillo.[8]
+
+### GadAAC
+
+- URL: https://apps.apple.com/pl/app/gadaac/id6764790001
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: communication-aac
+- Query: autism communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Free picture-based AAC app for children and adults with autism or limited speech, including custom photo tiles, visual schedules, First/Then boards, accessibility labels, and high-contrast mode.
+
+### Eloquia
+
+- URL: https://apps.apple.com/ie/app/eloquia/id6762588227
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: communication-aac
+- Query: autism communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: AAC communicator designed for autistic and neurodivergent people, families, therapists, and care teams.[6]

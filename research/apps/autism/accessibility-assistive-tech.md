@@ -1438,3 +1438,33 @@
 - Query: autism accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Speech-recognition technology intended to make speech differences easier for other people and voice interfaces to understand.
+
+### Autism and Assistive Technology Resources
+
+- URL: https://atp.nebraska.gov/resource-tags/autism
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Nebraska Assistive Technology Partnership resource index covering AAC, visual strategies, executive functioning, accessible educational materials, iOS apps, and autism-related assistive technology.
+
+### Bridging Apps: Autism Assistive Technology Items of Interest
+
+- URL: https://bridgingapps.org/autism-assistive-technology-items-of-interest/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Public roundup of autism-related apps and assistive tools, including scheduling apps, Avaz AAC, calming resources, and social-emotional learning tools.
+
+### Assistive Technology for Autism: Tools That Help Kids
+
+- URL: https://www.autism360.com/assistive-technology-for-autism/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Survey of AAC, visual schedules, sensory tools, learning apps, speech-practice apps, and the VARA autism-support app.

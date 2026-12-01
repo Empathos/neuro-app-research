@@ -1238,3 +1238,43 @@
 - Query: autism emotional-regulation neurodivergent app research pass 501
 - Found: 2026-11-30
 - Description: Research record for the Stress Autism Mate app, which supports stress recognition, structured self-monitoring, personalized coping suggestions, and self-regulation among autistic adults.
+
+### WellBe: Smartwatch Application for Neurodivergent Adults Emotional Regulation
+
+- URL: https://academic.oup.com/iwc/advance-article-abstract/doi/10.1093/iwc/iwag027/8703888
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Research-led smartwatch application exploring personalized emotional-regulation support for neurodivergent adults, including everyday use, reflection, and social-support needs.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: In-the-moment support app for autism, ADHD, and other neurodivergent experiences; helps users record difficult moments, identify triggers, and choose regulation strategies.
+
+### Foxtale App
+
+- URL: https://www.autism.org.uk/autism-services-directory/foxtale-app-emotion-journalling-and-lessons
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Story-driven emotion-journaling and self-care game designed for a neurodivergent audience, with lessons focused on understanding and managing feelings.
+
+### An Empirical Study of a Virtual Self-Regulation Tool
+
+- URL: https://dl.acm.org/doi/10.1145/3800424.3800446
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Research lead on a browser-based virtual fidget tool designed to support self-regulation, attention, and emotional regulation during cognitively demanding activities.

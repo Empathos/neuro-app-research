@@ -1358,3 +1358,13 @@
 - Query: autism caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Caregiver behavior-tracking system designed to support systematic recording and data-informed discussions with clinical experts.
+
+### Mobile Stress Assessment and Management System
+
+- URL: https://dl.acm.org/doi/10.1007/978-3-032-31285-3_41
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Human-centered mobile application research for stress self-assessment and management involving neurodivergent users and caregivers.
