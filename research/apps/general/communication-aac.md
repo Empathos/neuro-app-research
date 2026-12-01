@@ -1648,3 +1648,23 @@
 - Query: general communication-aac neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Research-based Minspeak AAC vocabulary app intended for users with varied communication needs, including autism, apraxia, cerebral palsy, and related conditions.[2]
+
+### Unity AAC
+
+- URL: https://unityaacapp.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: communication-aac
+- Query: general communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Research-based AAC app using a Minspeak core-word vocabulary system for users across communication skill levels.
+
+### Al Maha AAC
+
+- URL: https://github.com/rayw706/almaha-aac
+- Source: perplexity-sonar
+- Condition: general
+- Support category: communication-aac
+- Query: general communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Arabic-English AAC communication aid for nonspeaking autistic children, combining visual symbols, sentence construction, NLP, and speech output.

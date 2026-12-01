@@ -1148,3 +1148,23 @@
 - Query: general caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-27
 - Description: Standardized digital assessment tool designed to collect environmental, clinical, and symptom-history data collaboratively from caregivers with clinician input.
+
+### Autism Copilot
+
+- URL: https://autismcopilot.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: AI caregiver-coaching app offering immediate strategies for autism-related meltdowns, with clinician-oriented licensing and speech-language-pathologist-informed guidance.
+
+### BRAINE Open
+
+- URL: https://open.braine.digital/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Open knowledge infrastructure connecting neurodiversity research, technology, software, datasets, digital-health resources, and practical materials for professionals and families.

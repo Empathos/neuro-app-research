@@ -1488,3 +1488,33 @@
 - Query: general education-learning neurodivergent app research pass 501
 - Found: 2026-11-29
 - Description: Open-source adaptive learning platform designed with neurodivergent learners in mind, particularly children needing flexible and individualized educational experiences.[3]
+
+### Noggin
+
+- URL: https://github.com/NCCL-Research/Noggin
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open research repository for an adaptive learning platform designed around flexible, accessible, and individualized experiences for neurodivergent learners.
+
+### ENA Neurodiversity Resource Hub
+
+- URL: https://ena-neurodiversity.eu/neurodiversity-resource-hub/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: European resource hub curating practices, expert insights, and resources related to neurodiversity in higher education.
+
+### NeuroNavigation  Educational Apps for Neurodivergent Learners
+
+- URL: https://www.neuronavigation.org/post/top-10-educational-apps-for-neurodivergent-learners
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Public overview of educational apps supporting organization, focus, communication, stress management, and self-paced learning.

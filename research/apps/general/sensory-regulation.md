@@ -1098,3 +1098,23 @@
 - Query: general sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-29
 - Description: Sensory-regulation app intended for people sensitive to visual, sound, or emotional triggers, including neurodivergent users.[5]
+
+### NuroTok  Official Product Page
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Provides breathing tools, soothing sounds, a reel counter, on-device content filtering, and gentle limits for selected social-media platforms.
+
+### Burble  Sensory Regulation App
+
+- URL: https://www.burbleneuro.com/page
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: A software-only sensory-regulation environment for phones, tablets, and televisions using slow visual fields and sound designed for sensory support.

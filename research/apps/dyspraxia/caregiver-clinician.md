@@ -839,16 +839,6 @@
 - Found: 2026-11-11
 - Description: Therapist-, coach-, and teacher-oriented app with visual-perception exercises, individualized activity creation, lesson organization, progress support, and exercise exchange.
 
-### Utilization of a Mobile Application for Motor Skill Evaluation in Children
-
-- URL: https://www.mdpi.com/2076-3417/11/2/663/pdf
-- Source: perplexity-sonar
-- Condition: dyspraxia
-- Support category: caregiver-clinician
-- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
-- Found: 2026-11-11
-- Description: Research paper describing an Android app for fine-motor assessment and exercise design, with adjustable difficulty, session data collection, and physiotherapist access to performance data.
-
 ### The OT Corner with Mrs. K
 
 - URL: https://studio.com/apps/jennifer-kubinski/support

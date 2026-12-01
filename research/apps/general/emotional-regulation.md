@@ -878,3 +878,13 @@
 - Query: general emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: An emotional-regulation and self-reflection app designed for ADHD, neurodivergent, highly sensitive, and emotionally overwhelmed users.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: In-the-moment support app for ADHD, autism, and neurodivergent wellbeing that helps users record difficult moments, identify triggers, and reflect on regulation strategies.
