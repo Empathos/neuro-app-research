@@ -1368,3 +1368,33 @@
 - Query: autism caregiver-clinician neurodivergent app research pass 501
 - Found: 2026-12-01
 - Description: Human-centered mobile application research for stress self-assessment and management involving neurodivergent users and caregivers.
+
+### BeeHop
+
+- URL: https://beehop.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Neurodivergent-child support app focused on communication, feelings check-ins, visual routines, a Calm Corner, talking picture cards, and parent notes that can be converted into reports for schools or health professionals.
+
+### Actually-Autistic-Developers Neurodiversity Resources
+
+- URL: https://github.com/Actually-Autistic-Developers/neurodiversity-resources
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Public GitHub collection of neurodiversity resources, including autistic-led materials, research-related resources, support groups, and community-oriented references.
+
+### Autistic Collaboration Knowledge Repository
+
+- URL: https://autcollab.org/knowledge-repository/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Autistic-led knowledge repository centered on autistic culture, lived experience, participatory research, peer support, and co-created support models for autistic and otherwise neurodivergent people.

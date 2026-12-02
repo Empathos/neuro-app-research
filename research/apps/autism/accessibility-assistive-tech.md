@@ -1468,3 +1468,33 @@
 - Query: autism accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: Survey of AAC, visual schedules, sensory tools, learning apps, speech-practice apps, and the VARA autism-support app.
+
+### Cboard
+
+- URL: https://cboard.io/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Open-source augmentative and alternative communication (AAC) system with text-to-speech support, available as a browser-based progressive web app.
+
+### Voiceitt
+
+- URL: https://voiceitt.com/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Speech-recognition technology intended to help people with speech differences communicate through voice-controlled interfaces.
+
+### Assistive technology tools for autism  Speechify
+
+- URL: https://speechify.com/blog/what-are-assistive-technology-tools-autism/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Overview of text-to-speech, OCR, audiobooks, AAC, visual schedules, and other communication and daily-living accessibility tools.

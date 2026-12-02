@@ -1398,3 +1398,13 @@
 - Query: autism sensory-regulation neurodivergent app research pass 501
 - Found: 2026-12-01
 - Description: Printable sensory-regulation worksheet for tracking sensory needs and supporting structured reflection, with relevance to autism and ADHD contexts.
+
+### SHIFT - Regulate & Reset
+
+- URL: https://apps.apple.com/az/app/shift-regulate-reset/id6759524862
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Regulation app designed for autistic, ADHD, and other neurodivergent users, with modes for sensory overload, spiraling thoughts, and emotional dysregulation.
