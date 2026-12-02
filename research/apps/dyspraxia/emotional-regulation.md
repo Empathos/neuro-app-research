@@ -1,14 +1,4 @@
 
-### 8gi-foundation/8gentjr
-
-- URL: https://github.com/8gi-foundation/8gentjr
-- Source: github-search
-- Condition: dyspraxia
-- Support category: emotional-regulation
-- Query: dyspraxia emotional regulation app
-- Found: 2026-06-19
-- Description: 8gent Jr - Personalised AI OS for neurodivergent children. Free forever.
-
 ### psychological-safety-yogis/awesome-neurodiversity-II
 
 - URL: https://github.com/psychological-safety-yogis/awesome-neurodiversity-II
@@ -668,3 +658,93 @@
 - Query: dyspraxia emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Peer-reviewed study of a mobile health app screening for several neurodevelopmental disorders, including dyspraxia, and providing related parent-support functions.
+
+### WellBe: Participatory Design and Development of a Smartwatch Application for Neurodivergent Adults Emotional Regulation
+
+- URL: https://academic.oup.com/iwc/advance-article-abstract/doi/10.1093/iwc/iwag027/8703888
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: Research lead describing a participatory smartwatch application for neurodivergent adults emotional regulation, developed through workshops and evaluated in a 90-day in-the-wild study.
+
+### wNDerful App
+
+- URL: https://www.wnderful.app/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Emotional-regulation and connection app for neurodivergent people, including users with dyspraxia, ADHD, autism, dyslexia, and sensory-processing difficulties.
+
+### Rainbow of Emotions App
+
+- URL: https://rainbowofemotions.app/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Evidence-informed, neuro-affirming tool for identifying emotions, noticing body clues, understanding intensity, selecting regulation strategies, and reflecting on outcomes.
+
+### Mindum
+
+- URL: https://mindum.app/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: App for tracking and regulating emotions, energy, focus, and sensory balance, designed for neurodivergent and highly sensitive people.
+
+### CoRegulate
+
+- URL: https://coregulateadhd.com/about
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Neurodivergent-focused emotional-regulation app offering guided tools and techniques described as grounded in therapeutic practice.
+
+### The Feelings Wheel
+
+- URL: https://apps.apple.com/us/app/the-feelings-wheel/id6756626873
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Interactive visual feelings wheel for emotion identification, guided reflection, longitudinal analytics, and optional AI insights; positioned for neurodivergent users and therapy-related reflection.
+
+### Narrative Review of Digital Health Interventions for Emotion Regulation in ADHD
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11907170/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Open-access review identifying promising approaches for emotion-regulation digital health interventions and noting limited direct evidence for existing adolescent ADHD apps.
+
+### Navigating Neurodivergence with AI Chatbots
+
+- URL: https://dl.acm.org/doi/10.1145/3772318.3791334
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Research lead examining neurodivergent peoples use of AI chatbots for emotional regulation, working memory, communication, planning, education, and self-motivation, with discussion extending to dyspraxia.
+
+### SHIFT - Regulate & Reset
+
+- URL: https://apps.apple.com/za/app/shift-regulate-reset/id6759524862
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: emotional-regulation
+- Query: dyspraxia emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Crisis-regulation tool for ADHD, autistic, and other neurodivergent users, with modes for spiraling, shutdown, sensory overload, and related states.

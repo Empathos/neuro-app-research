@@ -738,3 +738,53 @@
 - Query: dyspraxia daily-living neurodivergent app research pass 501
 - Found: 2026-11-23
 - Description: Picture-schedule and social-narrative app that breaks daily-living tasks into sequential steps to support independence and routine completion for neurodivergent children.
+
+### NeuroNavigate
+
+- URL: https://apps.apple.com/au/app/neuronavigate/id6803172369
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: Low-stimulation companion for neurodivergent teens and adults, aimed at navigating overwhelming tasks and challenging social situations.
+
+### Mind Minder: Daily Support
+
+- URL: https://apps.apple.com/us/app/mind-minder-daily-support/id6800337114
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Cognitive-access assistant for neurodivergent adults, supporting task starts, overload recovery, change planning, social situations, and self-advocacy.
+
+### Kaboose for Individuals
+
+- URL: https://www.kaboose.app/for-individuals/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Public product page for Kabooses adult support tools, community features, learning content, and web/mobile access for everyday neurodivergent needs.
+
+### NeuroReHub Resources
+
+- URL: https://neurodiversityresourcehub.org/resources/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Public resource hub with practical guides, activities-of-daily-living checklists, communication aids, and assistive-technology resources.
+
+### Functional Life Skills Toolbox
+
+- URL: https://learningforapurpose.com/functional-life-skills-toolbox/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Resource library for neurodivergent teens and young adults containing life-skills roadmaps, task-analysis checklists, self-care, cooking, cleaning, budgeting, and independent-living tools.

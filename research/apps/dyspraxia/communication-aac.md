@@ -1508,3 +1508,83 @@
 - Query: dyspraxia communication-aac neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: AAC choice-board app designed with speech-pathology input. Large configurable buttons support users with motor difficulties and explicitly include dyspraxia among intended use cases.[9]
+
+### Make a Choice  AAC Buttons
+
+- URL: https://apps.apple.com/au/app/make-a-choice-aac-buttons/id1295966224
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Simple configurable choice-board app with two- or four-button layouts, text or images, device speech, and recorded voice support; explicitly describes use with dyspraxia.
+
+### GadAAC
+
+- URL: https://apps.apple.com/pl/app/gadaac/id6764790001
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: Picture-based AAC app with customizable photo tiles, visual schedules, First/Then sequences, large touch targets, screen-reader labels, high contrast, and dark mode.
+
+### Developmental Coordination Disorder AAC-Q Research
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12651524/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research article evaluating the AAC-Q-ES, a self-report measure of daily functional difficulties related to developmental coordination disorder and dyspraxia.
+
+### Augmentative and Alternative Communication in Autism Spectrum Disorder
+
+- URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11148795
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open-access case study examining iPad-based communication support, including word prediction and completion tools for streamlining written communication.
+
+### Augmentative and Alternative Communication
+
+- URL: https://en.wikipedia.org/wiki/Augmentative_and_alternative_communication
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Public overview of AAC methods, including communication boards, speech-generating devices, and multimodal support relevant to developmental verbal dyspraxia.
+
+### Make a Choice - AAC Buttons
+
+- URL: https://apps.apple.com/za/app/make-a-choice-aac-buttons/id1295966224
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: AAC choice-board app developed with speech-pathology input; supports customizable two- or four-button boards, images, text, recorded voices, and spoken output. The listing specifically identifies dyspraxia as a use case.
+
+### Autismappar Live App
+
+- URL: https://yeager.github.io/autismapps
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Publicly accessible live version of the open-source Autismappar collection, providing browser-based AAC and learning tools for neurodevelopmental and speech-language support.
+
+### Assistive Technology for Communication Impairments
+
+- URL: https://accesspress.org/assistive-technology-for-communication-impairments/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: communication-aac
+- Query: dyspraxia communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Public assistive-technology overview covering AAC systems and ETRAN, a communication method designed for people with speech disorders such as dyspraxia.

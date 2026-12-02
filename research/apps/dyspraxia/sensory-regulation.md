@@ -758,3 +758,83 @@
 - Query: dyspraxia sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: NHS resource covering sensory walks, fidget tools, movement and mindfulness apps, adaptive equipment, and strategies relevant to young people with dyspraxia and other neurodivergences.
+
+### GoRegulate
+
+- URL: https://play.google.com/store/apps/details?id=ca.goregulate.app
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Clinically informed regulation app intended for neurodivergent children, families, and care circles.
+
+### NuroTok: Sensory Regulation
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: iOS app with breathing tools, soothing sounds, a feelings picture board, and features intended to help with sensory overload.
+
+### GoRegulate
+
+- URL: https://play.google.com/store/apps/details?id=ca.goregulate.app&hl=en_US
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Android app for neurodivergent children and care circles, combining communication boards, emotional-regulation tools, fidgets, calm-tool selection, and co-regulation features.
+
+### NuroTok: Sensory Regulation App
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Sensory-regulation app for iPhone and Android designed for people sensitive to visual, sound, or emotional triggers, including neurodivergent users.
+
+### Burble
+
+- URL: https://www.burbleneuro.com/page
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Software-only sensory-regulation tool for families, schools, and clinics that uses calming visual and audio experiences on existing screens.
+
+### NuroTok
+
+- URL: https://nurotok.co.uk/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Sensory-regulation and digital-wellbeing app designed with neurodivergent adults in mind, offering user control over sensory input.
+
+### SenseExplorers
+
+- URL: https://senseexplorers.com/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Free paediatrician-led app for children and teenagers aged 417 with sensory differences, including dyspraxia; supports sensory check-ins and creates a shareable Sensory Passport.
+
+### EASe Auditory Stimulation App Study
+
+- URL: https://vision-play.com/wp-content/uploads/2016/02/EASe_app_study_Brenau_2013.pdf
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Public study describing the EASe app for auditory habituation and sensory-processing difficulties, with relevance to sensory modulation and dyspraxia research.

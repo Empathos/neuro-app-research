@@ -888,3 +888,23 @@
 - Query: dyspraxia executive-function neurodivergent app research pass 501
 - Found: 2026-11-22
 - Description: Neurodivergent-focused planning and time-management app that explicitly lists dyspraxia among its target users. Includes visual planning, mood tracking, journaling, notes, to-do lists, and support resources.
+
+### ParaCortex
+
+- URL: https://paracortexapp.com/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: executive-function
+- Query: dyspraxia executive-function neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Neurodivergent productivity app providing external executive-function support and practical planning tools.
+
+### Get Ready with Me  Google Play
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: executive-function
+- Query: dyspraxia executive-function neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Official Android listing for an executive-function app designed for neurodivergent teens and adults, including users with ADHD, autism, anxiety, and AuDHD.

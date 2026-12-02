@@ -839,16 +839,6 @@
 - Found: 2026-11-11
 - Description: Therapist-, coach-, and teacher-oriented app with visual-perception exercises, individualized activity creation, lesson organization, progress support, and exercise exchange.
 
-### Utilization of a Mobile Application for Motor Skill Evaluation in Children
-
-- URL: https://www.mdpi.com/2076-3417/11/2/663/pdf
-- Source: perplexity-sonar
-- Condition: dyspraxia
-- Support category: caregiver-clinician
-- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
-- Found: 2026-11-11
-- Description: Research paper describing an Android app for fine-motor assessment and exercise design, with adjustable difficulty, session data collection, and physiotherapist access to performance data.
-
 ### The OT Corner with Mrs. K
 
 - URL: https://studio.com/apps/jennifer-kubinski/support
@@ -1118,3 +1108,123 @@
 - Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: App Store listing for a home therapy app developed with allied health professionals for children aged 514 with dyspraxia or DCD, covering gross motor, fine motor, speech, and communication activities under caregiver or professional guidance.
+
+### DCD Handball
+
+- URL: https://play.google.com/store/apps/details?id=com.dcdhandball.app
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: App for professionals and parents that digitizes elements of the MABC-2 assessment approach and a 12-week mini-handball program; includes parent development tracking and emphasizes that screening results require qualified-specialist interpretation.[2]
+
+### Timocco Developmental Coordination Disorder
+
+- URL: https://www.timocco.com/diagnosis/dcd/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Motion-gaming platform for children with DCD, targeting body awareness, movement planning, balance, postural control, bilateral coordination, motor control, and accuracy.[5]
+
+### Daybook
+
+- URL: https://github.com/ellynkeith/daybook
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: Open-source shared caregiver logging app for a neurodivergent childs behavior, sleep, medications, and symptoms, with optional read-only access for co-parents or clinicians.
+
+### AUVIE
+
+- URL: https://www.auvie.app/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: Life-skills platform for neurodivergent children and teens, with clinician-written articles and practical tools for families and supporting adults.
+
+### Braindiverse
+
+- URL: https://braindiverse.org/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Clinician-led neurodevelopmental training and toolkit platform covering DCD/dyspraxia, with resources for families and professionals, assessment preparation, appointment support, and care-oriented digital tools.
+
+### NCCL-Research Noggin
+
+- URL: https://github.com/NCCL-Research/Noggin
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Open-source adaptive learning platform intended to make education more accessible and personalized for neurodivergent children.
+
+### neuroguia
+
+- URL: https://github.com/CrisLavalley/neuroguia
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Public repository for supervised conversational support in neurodivergent contexts, designed for users, caregivers, families, and educators.
+
+### ChatNeuroMD
+
+- URL: https://play.google.com/store/apps/details?id=com.base6a14ed9626dd0fe022fc30ae.app
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Android app for parents, educators, and clinicians featuring screening questionnaires for dyspraxia and related conditions, saved results, educational resources, and a clinician dashboard.
+
+### CLAWrity
+
+- URL: https://github.com/SudheerNaraharisetty/CLAWrity
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open-source neurodivergent-support skill offering body doubling, task decomposition, transition help, sensory breaks, social scripting, and celebration modes.
+
+### KeyAide for Clinicians
+
+- URL: https://www.keyaide.ai/for-clinicians
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Clinician-oriented resource for recommending practical, trauma-informed support to caregivers of neurodivergent children.
+
+### Health Innovation East Digital Health Hub: iRise and Raise
+
+- URL: https://healthinnovationeast.co.uk/health-innovation-east-digital-health-hub-launches-third-cohort-to-drive-app-innovation/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Digital-health innovation lead for parents and caregivers of neurodivergent children, combining evidence-informed tools, resilience strategies, emotional regulation support, and clinician insights.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: App designed with psychology professionals to help parents, carers, and neurodivergent adults record difficult moments, reflect on triggers, and develop practical support strategies.
