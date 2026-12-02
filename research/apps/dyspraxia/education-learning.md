@@ -1208,3 +1208,23 @@
 - Query: dyspraxia education-learning neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Educational app for children, parents, teachers, and professionals covering dyslexia, dyscalculia, dysgraphia, dyspraxia, ADHD, and other specific learning difficulties.
+
+### Ayoa for Education
+
+- URL: https://www.imindmap.com/education/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: education-learning
+- Query: dyspraxia education-learning neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Visual planning and mind-mapping workspace designed to support different learning styles, including learners with dyspraxia and other specific learning difficulties.
+
+### How SnapType Helps Students with Dyspraxia
+
+- URL: https://snaptypeapp.com/how-snaptype-helps-students-with-dyspraxia/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: education-learning
+- Query: dyspraxia education-learning neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Product guidance describing how SnapType converts worksheets into interactive digital documents so students can type or dictate answers.

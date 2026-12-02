@@ -1218,3 +1218,13 @@
 - Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: Digital-health innovation lead for parents and caregivers of neurodivergent children, combining evidence-informed tools, resilience strategies, emotional regulation support, and clinician insights.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: caregiver-clinician
+- Query: dyspraxia caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: App designed with psychology professionals to help parents, carers, and neurodivergent adults record difficult moments, reflect on triggers, and develop practical support strategies.

@@ -1,30 +1,30 @@
 # Latest Research Run
 
 - Condition: dyspraxia
-- UTC timestamp: 2026-12-01T15:56:53.080478+00:00
-- New findings: 10
-- Rejected dead links: 7
+- UTC timestamp: 2026-12-02T04:49:46.016261+00:00
+- New findings: 11
+- Rejected dead links: 9
 
 ## Support Categories
 
 ### communication-aac
 
-- `dyspraxia communication-aac neurodivergent app research pass 501`: 2 new finding(s), 1 rejected dead link(s)
-- `dyspraxia communication-aac neurodivergent app research pass 502`: 3 new finding(s), 1 rejected dead link(s)
+- `dyspraxia communication-aac neurodivergent app research pass 501`: 0 new finding(s), 1 rejected dead link(s)
+- `dyspraxia communication-aac neurodivergent app research pass 502`: 0 new finding(s), 1 rejected dead link(s)
 
 ### executive-function
 
 - `dyspraxia executive-function neurodivergent app research pass 501`: 0 new finding(s), 1 rejected dead link(s)
-- `dyspraxia executive-function neurodivergent app research pass 502`: 0 new finding(s), 1 rejected dead link(s)
+- `dyspraxia executive-function neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### sensory-regulation
 
-- `dyspraxia sensory-regulation neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `dyspraxia sensory-regulation neurodivergent app research pass 502`: 0 new finding(s), 1 rejected dead link(s)
+- `dyspraxia sensory-regulation neurodivergent app research pass 501`: 0 new finding(s), 1 rejected dead link(s)
+- `dyspraxia sensory-regulation neurodivergent app research pass 502`: 2 new finding(s), 1 rejected dead link(s)
 
 ### education-learning
 
-- `dyspraxia education-learning neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
+- `dyspraxia education-learning neurodivergent app research pass 501`: 2 new finding(s), 1 rejected dead link(s)
 - `dyspraxia education-learning neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### emotional-regulation
@@ -34,16 +34,16 @@
 
 ### daily-living
 
-- `dyspraxia daily-living neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `dyspraxia daily-living neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
+- `dyspraxia daily-living neurodivergent app research pass 501`: 1 new finding(s), 1 rejected dead link(s)
+- `dyspraxia daily-living neurodivergent app research pass 502`: 2 new finding(s), 0 rejected dead link(s)
 
 ### caregiver-clinician
 
-- `dyspraxia caregiver-clinician neurodivergent app research pass 501`: 2 new finding(s), 0 rejected dead link(s)
-- `dyspraxia caregiver-clinician neurodivergent app research pass 502`: 2 new finding(s), 0 rejected dead link(s)
+- `dyspraxia caregiver-clinician neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
+- `dyspraxia caregiver-clinician neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
 
 ### accessibility-assistive-tech
 
-- `dyspraxia accessibility-assistive-tech neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `dyspraxia accessibility-assistive-tech neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
+- `dyspraxia accessibility-assistive-tech neurodivergent app research pass 501`: 1 new finding(s), 0 rejected dead link(s)
+- `dyspraxia accessibility-assistive-tech neurodivergent app research pass 502`: 2 new finding(s), 0 rejected dead link(s)
 

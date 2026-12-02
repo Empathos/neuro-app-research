@@ -818,3 +818,23 @@
 - Query: dyspraxia sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Sensory-regulation and digital-wellbeing app designed with neurodivergent adults in mind, offering user control over sensory input.
+
+### SenseExplorers
+
+- URL: https://senseexplorers.com/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Free paediatrician-led app for children and teenagers aged 417 with sensory differences, including dyspraxia; supports sensory check-ins and creates a shareable Sensory Passport.
+
+### EASe Auditory Stimulation App Study
+
+- URL: https://vision-play.com/wp-content/uploads/2016/02/EASe_app_study_Brenau_2013.pdf
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: sensory-regulation
+- Query: dyspraxia sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Public study describing the EASe app for auditory habituation and sensory-processing difficulties, with relevance to sensory modulation and dyspraxia research.

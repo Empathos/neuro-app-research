@@ -798,3 +798,33 @@
 - Query: dyspraxia accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: iOS keyboard aimed at people with dyspraxia, dysgraphia, dyslexia, attention difficulties, or visual fatigue; lists VoiceOver, Dynamic Type, and Reduce Motion support.
+
+### Neurodiversity GitHub Topic
+
+- URL: https://github.com/topics/neurodiversity?l=dart
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: accessibility-assistive-tech
+- Query: dyspraxia accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Directory of public neurodiversity projects, including local-first task support, sensory-friendly fitness, and study tools for ADHD, dyslexia, and autism.
+
+### Tailo Assistive Technology App
+
+- URL: https://tailoapp.com/who-we-help/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: accessibility-assistive-tech
+- Query: dyspraxia accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Assistive technology app for students, including structured organisation and simplified reading support for students with dyspraxia and processing challenges.
+
+### AccessSuite AI
+
+- URL: https://github.com/AVauraTech/assistive-ai-accessibility-suite
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: accessibility-assistive-tech
+- Query: dyspraxia accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Open-source browser-based accessibility suite combining tools such as live captions, document reading, scene description, eye-gaze control, and text simplification.

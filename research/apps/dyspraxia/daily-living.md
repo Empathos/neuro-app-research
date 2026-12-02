@@ -758,3 +758,33 @@
 - Query: dyspraxia daily-living neurodivergent app research pass 502
 - Found: 2026-11-29
 - Description: Cognitive-access assistant for neurodivergent adults, supporting task starts, overload recovery, change planning, social situations, and self-advocacy.
+
+### Kaboose for Individuals
+
+- URL: https://www.kaboose.app/for-individuals/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Public product page for Kabooses adult support tools, community features, learning content, and web/mobile access for everyday neurodivergent needs.
+
+### NeuroReHub Resources
+
+- URL: https://neurodiversityresourcehub.org/resources/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Public resource hub with practical guides, activities-of-daily-living checklists, communication aids, and assistive-technology resources.
+
+### Functional Life Skills Toolbox
+
+- URL: https://learningforapurpose.com/functional-life-skills-toolbox/
+- Source: perplexity-sonar
+- Condition: dyspraxia
+- Support category: daily-living
+- Query: dyspraxia daily-living neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Resource library for neurodivergent teens and young adults containing life-skills roadmaps, task-analysis checklists, self-care, cooking, cleaning, budgeting, and independent-living tools.
