@@ -1668,3 +1668,13 @@
 - Query: general communication-aac neurodivergent app research pass 501
 - Found: 2026-12-01
 - Description: Arabic-English AAC communication aid for nonspeaking autistic children, combining visual symbols, sentence construction, NLP, and speech output.
+
+### OneTalker
+
+- URL: https://codeberg.org/OneTalker/OneTalker/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: communication-aac
+- Query: general communication-aac neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Free, open-source AAC desktop app designed to provide speech support across desktop platforms.

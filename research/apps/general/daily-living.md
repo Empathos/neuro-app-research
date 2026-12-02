@@ -1028,3 +1028,23 @@
 - Query: general daily-living neurodivergent app research pass 501
 - Found: 2026-11-27
 - Description: Day-planning app built for ADHD, autism, AuDHD, and overwhelmed users; adapts task scheduling around energy and helps maintain momentum.
+
+### Mind Minder: Daily Support
+
+- URL: https://apps.apple.com/us/app/mind-minder-daily-support/id6800337114
+- Source: perplexity-sonar
+- Condition: general
+- Support category: daily-living
+- Query: general daily-living neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Cognitive-access assistant designed to provide calm daily support for neurodivergent adults.
+
+### Focufly
+
+- URL: https://apps.apple.com/es/app/focufly/id6817972304
+- Source: perplexity-sonar
+- Condition: general
+- Support category: daily-living
+- Query: general daily-living neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Daily planner for neurodivergent adults featuring time-blocked schedules from morning through evening and task checkoffs.

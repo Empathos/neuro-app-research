@@ -1168,3 +1168,23 @@
 - Query: general caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: Open knowledge infrastructure connecting neurodiversity research, technology, software, datasets, digital-health resources, and practical materials for professionals and families.
+
+### ECHO Autism: EDx and Canvas Dx
+
+- URL: https://formative.jmir.org/2025/1/e80733/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Caregiver mobile workflow paired with clinician training and diagnostic support for autism assessment in primary care settings.
+
+### Neurodivergent Clinician Emergency-Care Guidance
+
+- URL: https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/bbd3751e-f526-450f-ae30-497f446a404d/content
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: University of Melbourne repository document offering clinician guidance for caring for neurodivergent patients, including communication preferences and caregiver involvement.

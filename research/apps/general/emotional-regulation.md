@@ -888,3 +888,23 @@
 - Query: general emotional-regulation neurodivergent app research pass 501
 - Found: 2026-12-01
 - Description: In-the-moment support app for ADHD, autism, and neurodivergent wellbeing that helps users record difficult moments, identify triggers, and reflect on regulation strategies.
+
+### Cogs Mental Wellbeing Coach
+
+- URL: https://apps.apple.com/sn/app/cogs-mental-wellbeing-coach/id1659678971
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: A neurodivergent-designed wellbeing app with chat-based support, stimming features, self-regulation tools, and practical strategies for managing overwhelming emotions.
+
+### NeuroNavigate
+
+- URL: https://apps.apple.com/us/app/neuronavigate/id6803172369
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: A low-stimulation ADHD and autism support app offering a regulation library, daily check-ins, mind dumps, focus tools, reminders, and other features for navigating overwhelming tasks and situations.
