@@ -1678,3 +1678,13 @@
 - Query: adhd emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Official AWS documentation describing CloudFront 502 responses caused by failure to connect to or obtain a valid response from the origin.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: App designed with psychology professionals to support ADHD, autism, and other neurodivergent experiences. It helps users record difficult moments, identify triggers, and choose regulation strategies.

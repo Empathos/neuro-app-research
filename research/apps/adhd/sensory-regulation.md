@@ -1468,3 +1468,23 @@
 - Query: adhd sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Open-access feasibility study of a sensory-diet smartphone application for children with ADHD; the app included 105 animated sensory exercises and educational content.
+
+### NuroTok: Sensory Regulation  Google Play
+
+- URL: https://play.google.com/store/apps/details?id=com.nurotok.app
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Android version combining practical sensory tools, screen-time support, and content filtering for users who find screens overwhelming.
+
+### NuroTok official product page
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Official product information for a sensory-regulation app aimed at autistic and ADHD adults and others affected by sensory or emotional triggers.

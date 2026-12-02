@@ -1198,3 +1198,13 @@
 - Query: adhd caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Research lead on connected ADHD health systems involving caregivers, clinicians, patient-facing apps, caregiver feedback, and clinician support portals.[5]
+
+### SenLife
+
+- URL: https://mysenlife.com/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: caregiver-clinician
+- Query: adhd caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: App for parents of neurodivergent children that tracks behavior and generates reports, with an optional clinician-supported strengths and needs review.

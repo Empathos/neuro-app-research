@@ -1598,3 +1598,23 @@
 - Query: adhd executive-function neurodivergent app research pass 501
 - Found: 2026-11-30
 - Description: Executive-function app for neurodivergent teens and adults that breaks routines into steps and supports transitions.
+
+### WhisperPlan
+
+- URL: https://www.whisperplan.app/productivity-for-neurodivergent
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Voice-first iOS planning app marketed for neurodivergent users and ADHD-oriented task planning.
+
+### Booost Executive Function App
+
+- URL: https://www.booosteducation.com/blog/booost-and-executive-function
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: App built around executive-function support for people with ADHD, autism, and specific learning difficulties, including planning, prioritization, task initiation, and follow-through.
