@@ -728,3 +728,13 @@
 - Query: executive-function emotional-regulation neurodivergent app research pass 501
 - Found: 2026-11-23
 - Description: Open-source, neurodiversity-affirming ADHD focus companion designed to provide ambient support without disrupting focus states.
+
+### Thruday for Android
+
+- URL: https://play.google.com/store/apps/details?hl=en_US&id=com.thrudayapp.thruday_app
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: emotional-regulation
+- Query: executive-function emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Neurodivergent-focused time-management app for planning, executive-function support, and emotional-regulation needs associated with ADHD and autism.

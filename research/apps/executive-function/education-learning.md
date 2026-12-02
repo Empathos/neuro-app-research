@@ -1198,3 +1198,23 @@
 - Query: executive-function education-learning neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Visual planning and learning app for diverse cognitive profiles, with executive-function support and bite-sized neuroinclusion courses.
+
+### EF Academy: Executive Skills
+
+- URL: https://apps.apple.com/ch/app/ef-academy-executive-skills/id6755933987?l=en-GB
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: education-learning
+- Query: executive-function education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: An App Store app for children and teens that uses daily missions, visual progress tracking, and time-management tools to build planning, organization, focus, and other executive-function skills.
+
+### BrainDojo: ADHD Brain Training
+
+- URL: https://apps.apple.com/hr/app/braindojo-adhd-brain-training/id6739862455
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: education-learning
+- Query: executive-function education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: An App Store brain-training app centered on focus and working-memory games, including a kids-oriented learning-games offering.

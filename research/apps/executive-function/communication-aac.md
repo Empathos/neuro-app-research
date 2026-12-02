@@ -1148,3 +1148,13 @@
 - Query: executive-function communication-aac neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Public guide to apps supporting autistic users across social communication, sensory processing, and executive functioning, including AAC options such as Flip Writer AAC and Proloquo2Go.
+
+### Awesome Neurodivergent Learning
+
+- URL: https://github.com/allinclusivetutoring/awesome-neurodivergent-learning/blob/main/README.md
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Curated repository of tools and resources for neurodivergent learners, including executive-function study supports and digital self-management resources.

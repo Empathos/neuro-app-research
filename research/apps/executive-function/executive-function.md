@@ -938,3 +938,23 @@
 - Query: executive-function executive-function neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: iOS productivity app designed around variable capacity, flexible planning, and reduced executive-function demands.
+
+### Everyday Technology Practices of Adults with ADHD
+
+- URL: https://dl.acm.org/doi/full/10.1145/3797867.3829014
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Academic research lead on neurodivergent-centered assistive technology design, discussing productivity apps, time-tracking tools, gamified interventions, and the need for stronger efficacy and user-satisfaction research.[5]
+
+### Mobile Application Research PDF: Autism and/or ADHD Daily Routines
+
+- URL: https://accessible-eu-centre.ec.europa.eu/document/download/ea710e41-61d3-4a8a-a5c7-9d9b1b242113_en?filename=SLOVENIA_REFERENCE_6_Mobile+Application.pdf&prefLang=el
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Public research document describing development and evaluation of the Pica app, including a 14-participant pilot focused on independent daily routines, visual timing, and executive-function support.[3]

@@ -794,3 +794,53 @@
 - Query: executive-function caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Clinical trial studying a game-based executive-function app combined with online parent coaching for children with autism and their caregivers.
+
+### Seva
+
+- URL: https://myseva.ai/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Care-coordination tool for families navigating autism and ADHD that connects home, school, therapy, and clinical information while supporting controlled sharing with care teams.
+
+### EnrichMyCare
+
+- URL: https://apps.apple.com/in/app/enrichmycare/id1460521115
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Care platform for children and young people with autism, ADHD, neurodisabilities, and related conditions; supports caregiver tracking, progress reports, and secure sharing with professionals.
+
+### Tracto
+
+- URL: https://apps.apple.com/jp/app/tracto/id1529165730?l=en-US
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: ADHD and autism parenting app that lets families invite relatives, teachers, and caregivers to collaborate and understand a child's progress across environments.
+
+### Startly
+
+- URL: https://github.com/hxli-dev/Startly---for-overwhelmed-minds
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Open-source project combining AI guidance, friction-reducing task support, and gamification for neurodivergent youth experiencing task-initiation and executive-function difficulties.
+
+### Trayt
+
+- URL: https://www.mobihealthnews.com/content/trayts-new-app-help-people-neurodevelopmental-disorders-track-symptoms
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Neurodevelopmental symptom-tracking app and web platform for patients, caregivers, physicians, and therapists, supporting data sharing, progress tracking, and care coordination.
