@@ -1,36 +1,36 @@
 # Latest Research Run
 
 - Condition: autism
-- UTC timestamp: 2026-12-02T04:37:35.936987+00:00
-- New findings: 7
+- UTC timestamp: 2026-12-03T09:18:41.314615+00:00
+- New findings: 14
 - Rejected dead links: 2
 
 ## Support Categories
 
 ### communication-aac
 
-- `autism communication-aac neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
+- `autism communication-aac neurodivergent app research pass 501`: 2 new finding(s), 0 rejected dead link(s)
 - `autism communication-aac neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### executive-function
 
 - `autism executive-function neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `autism executive-function neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
+- `autism executive-function neurodivergent app research pass 502`: 0 new finding(s), 1 rejected dead link(s)
 
 ### sensory-regulation
 
 - `autism sensory-regulation neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `autism sensory-regulation neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
+- `autism sensory-regulation neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### education-learning
 
-- `autism education-learning neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
+- `autism education-learning neurodivergent app research pass 501`: 2 new finding(s), 0 rejected dead link(s)
 - `autism education-learning neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### emotional-regulation
 
-- `autism emotional-regulation neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `autism emotional-regulation neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
+- `autism emotional-regulation neurodivergent app research pass 501`: 1 new finding(s), 0 rejected dead link(s)
+- `autism emotional-regulation neurodivergent app research pass 502`: 3 new finding(s), 0 rejected dead link(s)
 
 ### daily-living
 
@@ -39,11 +39,11 @@
 
 ### caregiver-clinician
 
-- `autism caregiver-clinician neurodivergent app research pass 501`: 1 new finding(s), 2 rejected dead link(s)
-- `autism caregiver-clinician neurodivergent app research pass 502`: 2 new finding(s), 0 rejected dead link(s)
+- `autism caregiver-clinician neurodivergent app research pass 501`: 2 new finding(s), 0 rejected dead link(s)
+- `autism caregiver-clinician neurodivergent app research pass 502`: 0 new finding(s), 1 rejected dead link(s)
 
 ### accessibility-assistive-tech
 
-- `autism accessibility-assistive-tech neurodivergent app research pass 501`: 2 new finding(s), 0 rejected dead link(s)
+- `autism accessibility-assistive-tech neurodivergent app research pass 501`: 3 new finding(s), 0 rejected dead link(s)
 - `autism accessibility-assistive-tech neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
 

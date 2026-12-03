@@ -1398,3 +1398,23 @@
 - Query: autism caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-12-02
 - Description: Autistic-led knowledge repository centered on autistic culture, lived experience, participatory research, peer support, and co-created support models for autistic and otherwise neurodivergent people.
+
+### Modern Village
+
+- URL: https://www.modernvillage.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Family-support platform for neurodivergent children that emphasizes consistent strategies across home and school and includes clinician involvement.
+
+### Pilot of an AI-Enabled Autism Caregiver Support Tool
+
+- URL: https://clinicaltrials.gov/study/NCT07821619
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Clinical-trial lead for a prospective pilot evaluating an AI-enabled autism caregiver-support tool developed with caregiver, clinician, educator, and community input.

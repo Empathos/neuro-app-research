@@ -1498,3 +1498,43 @@
 - Query: autism accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-12-02
 - Description: Overview of text-to-speech, OCR, audiobooks, AAC, visual schedules, and other communication and daily-living accessibility tools.
+
+### CLAWrity
+
+- URL: https://github.com/SudheerNaraharisetty/CLAWrity
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Open-source support skill for ADHD, autism, and AuDHD, offering body doubling, task decomposition, transition help, sensory breaks, social scripting, and celebration modes.
+
+### Accessabilitee
+
+- URL: https://apps.apple.com/us/app/accessabilitee/id6759537476
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: App Store listing for an accessibility app designed for dyslexia, autism, and other neurodivergent conditions, including enlarged text support.
+
+### GitHub Neurodiversity Topic
+
+- URL: https://github.com/topics/neurodiversity?l=dart
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Public repository collection featuring tools such as Neurohelp, a local-first Flutter app intended to break overwhelming tasks into smaller steps for neurodivergent users.
+
+### AAC Communication Board Multi
+
+- URL: https://apps.apple.com/sg/app/aac-communication-board-multi/id6756518817
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Offline communication-board app for autism, speech delays, and communication challenges, offering text-to-speech and customizable boards.

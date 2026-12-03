@@ -1648,3 +1648,23 @@
 - Query: autism education-learning neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: Sensory, communication, focus, emotional-learning, fine-motor, calming, and educational games for autistic and other neurodivergent children.
+
+### Jade  Learning Through Play
+
+- URL: https://apps.apple.com/ee/app/jade-learning-through-play/id1473169233
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: iOS learning-through-play app for children ages 311, supporting attention, auditory memory, reasoning, emotional recognition, and learning for autism and other developmental differences.
+
+### EMPOWER Project
+
+- URL: https://cordis.europa.eu/article/id/466202-how-digital-games-helped-neurodivergent-pupils-focus
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: EU-funded research and development project using game-based activities, teacher-support tools, and optional sensors to address learning barriers for children with neurodevelopmental disorders.

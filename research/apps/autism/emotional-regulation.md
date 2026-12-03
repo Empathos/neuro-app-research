@@ -1278,3 +1278,43 @@
 - Query: autism emotional-regulation neurodivergent app research pass 501
 - Found: 2026-12-01
 - Description: Research lead on a browser-based virtual fidget tool designed to support self-regulation, attention, and emotional regulation during cognitively demanding activities.
+
+### NeuroMind
+
+- URL: https://play.google.com/store/apps/details?id=com.patriciocastro.neuromind&hl=en&gl=dk
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Android support app for autistic and other neurodivergent users with a crisis toolkit, guided breathing, grounding, ambient sounds, planning, and communication tools.
+
+### Emotion regulation app for school inclusion
+
+- URL: https://orbi.uliege.be/handle/2268/248470
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Tablet application designed to help adolescents with autism self-regulate emotions in inclusive classrooms; evaluated over three months in a school setting.
+
+### Participatory technology for autistic emotion regulation
+
+- URL: https://link.springer.com/content/pdf/10.1007/s10803-021-05392-z.pdf
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Participatory study examining how technology, including physiological sensing and wearable systems, can support emotion awareness and regulation for autistic people.
+
+### Superheroe participatory biofeedback system
+
+- URL: https://dl.acm.org/doi/10.1145/3803784.3816852
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Participatory biofeedback system using pictorial self-report, personalized avatars, and creative activity to explore emotional regulation for neurodivergent users.
