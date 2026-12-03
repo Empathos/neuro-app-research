@@ -1148,3 +1148,53 @@
 - Query: tourette caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: Open-source conversational AI project focused on socioemotional and functional support in neurodivergent contexts for users, caregivers, families, and educators.[5]
+
+### Tourette Association of America Patient Toolkit
+
+- URL: https://tourette.org/resource/patient-tool-kit/
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: caregiver-clinician
+- Query: tourette caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A patient and family toolkit covering Tourette syndrome and other tic disorders, intended as a starting point for understanding impacts and support needs.[7]
+
+### Tourette Action Resource Library  Managing TS
+
+- URL: https://www.tourettes-action.org.uk/rescat-7-managing-ts.html
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: caregiver-clinician
+- Query: tourette caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A resource library covering digital therapies, learning tools for communication with teachers and others, childrens workbooks, and caregiver support groups.[4]
+
+### Tourette Action Resource Library  Support
+
+- URL: https://www.tourettes-action.org.uk/rescat-6-support.html
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: caregiver-clinician
+- Query: tourette caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Support resources including parent and caregiver groups, online-support research, and a handbook for parents and professionals.[5]
+
+### Neurodiversity Toolkit  Tourettes Syndrome Factsheet
+
+- URL: https://www.uhb.nhs.uk/media/tlco5yo0/tourettessyndromeneurodiversitytoolkit.pdf
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: caregiver-clinician
+- Query: tourette caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: An NHS-linked factsheet with practical support strategies for Tourette syndrome, including identifying triggers, reducing stress, planning work, and communicating support needs.[1]
+
+### Neurodivergent Questions Chatbot
+
+- URL: https://neuroshelter.com/
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: caregiver-clinician
+- Query: tourette caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A public neurodiversity-affirming chatbot covering Tourettes and related neurodivergent questions, with guidance for parents, partners, teachers, employers, and other supporters.[2]

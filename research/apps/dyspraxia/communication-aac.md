@@ -1459,16 +1459,6 @@
 - Found: 2026-11-22
 - Description: Free, open-source AAC desktop application designed to provide an accessible voice and support alternative communication.
 
-### KC TalkBoard
-
-- URL: https://play.google.com/store/apps/details?id=kc.aac.app
-- Source: perplexity-sonar
-- Condition: dyspraxia
-- Support category: communication-aac
-- Query: dyspraxia communication-aac neurodivergent app research pass 501
-- Found: 2026-11-22
-- Description: Communication app offering an ABC letterboard, voice synthesis, interactive choice boards, and customizable phrase libraries for non-speaking users.
-
 ### BridgeAAC
 
 - URL: https://github.com/bridgeaac

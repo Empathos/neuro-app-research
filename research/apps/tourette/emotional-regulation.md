@@ -548,3 +548,13 @@
 - Query: tourette emotional-regulation neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: Narrative review covering digital and telehealth delivery of CBIT, habit-reversal training, exposure-based treatment, and app-supported tic interventions.
+
+### NuroTok
+
+- URL: https://apps.apple.com/ng/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: emotional-regulation
+- Query: tourette emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A sensory-regulation app offering breathing tools, soothing sounds, a feelings picture board, and support for overload and emotional triggers.

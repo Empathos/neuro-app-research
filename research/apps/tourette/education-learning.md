@@ -1068,3 +1068,53 @@
 - Query: tourette education-learning neurodivergent app research pass 502
 - Found: 2026-12-01
 - Description: Research study evaluating a serious psychoeducational board game for tic management, social adjustment, mental health, and adolescent learning.
+
+### Digital and Remote Behavioral Therapies for Treating Tic Disorders
+
+- URL: https://www.ncbi.nlm.nih.gov/pmc/articles/9334700
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Review of digitally delivered behavioral therapies for tic disorders, covering websites, mobile apps, telehealth, clinical trials, and implementation gaps.
+
+### Understanding of Tic Disorders in Children and Adolescents and Perspectives on a Digital Intervention
+
+- URL: https://pubmed.ncbi.nlm.nih.gov/41313633/
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: PubMed record for qualitative research on primary-care professionals understanding of tic disorders and views of an app-based intervention for families and clinicians.
+
+### Effects of a Board Game on Tic Management and Psychosocial Functioning in Adolescents With Tourette Syndrome
+
+- URL: https://games.jmir.org/2025/1/e76208/
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Randomized controlled trial of a psychoeducational board game supporting Tourette education, tic-management skills, coping strategies, and psychosocial functioning.
+
+### School Psychologists Training and Knowledge of Tourette Syndrome
+
+- URL: https://search.ndltd.org/etd/chapman/oai:digitalcommons.chapman.edu:ces_dissertations-1015
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Repository record for a dissertation examining school psychologists Tourette syndrome knowledge and their role in academic, behavioral, emotional, and social support.
+
+### Difficulties Experienced by Young People with Tourette Syndrome in Secondary School
+
+- URL: https://durham-repository.worktribe.com/output/1394593
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: education-learning
+- Query: tourette education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Research repository record for a mixed-methods study describing school difficulties from student, parent, and staff perspectives.

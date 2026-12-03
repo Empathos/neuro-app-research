@@ -698,3 +698,23 @@
 - Query: tourette accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Digital math workspace referenced by the Tourette Association as an assistive-technology option for organizing mathematical work.
+
+### Neupulse C
+
+- URL: https://www.nottingham.ac.uk/vision/life-changing-technology-for-people-with-tourette-syndrome
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: accessibility-assistive-tech
+- Query: tourette accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: University of Nottingham page describing a smartphone-controlled wrist-worn device designed to provide non-invasive stimulation for people experiencing Tourette-related tics.
+
+### ORBIT Digital Therapy for Tics
+
+- URL: https://pharmaphorum.com/news/digital-therapy-tourette-syndrome-backed-nhs-use
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: accessibility-assistive-tech
+- Query: tourette accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Public report on ORBIT, a browser-based guided digital intervention using videos, animations, and interactive exercises for children and young people with chronic tic disorders.
