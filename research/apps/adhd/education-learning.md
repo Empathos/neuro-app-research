@@ -1848,3 +1848,23 @@
 - Query: adhd education-learning neurodivergent app research pass 502
 - Found: 2026-12-02
 - Description: Curated repository of open-source tools, frameworks, and resources for neurodivergent learners, educators, and parents, including executive-function and ADHD supports.
+
+### Bloom AI Notebook
+
+- URL: https://apps.apple.com/au/app/bloom-ai-notebook/id6760239059
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: AI study notebook that turns lectures, videos, and documents into organized study materials, with a stated focus on students with ADHD, dyslexia, and auditory-processing challenges.
+
+### Bloom AI Notebook
+
+- URL: https://apps.apple.com/gh/app/bloom-ai-notebook/id6760239059
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: AI study notebook that converts lectures, videos, and documents into organized study materials, with a stated focus on students with ADHD, dyslexia, and auditory-processing challenges.

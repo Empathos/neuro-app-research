@@ -1218,3 +1218,43 @@
 - Query: adhd accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-28
 - Description: Public GitHub organization featuring an Android accessibility service designed to help people with attention-related conditions, including ADHD, manage their digital environment.
+
+### Understood Assistive Technology Examples
+
+- URL: https://www.understood.org/en/articles/examples-of-assistive-technology-adaptive-tools
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: accessibility-assistive-tech
+- Query: adhd accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Public guide to assistive technologies supporting ADHD and neurodivergent learners, including text-to-speech, speech recognition, timers, graphic organizers, and focus aids.
+
+### Everway Assistive Technology
+
+- URL: https://www.everway.com/solutions/assistive-tech/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: accessibility-assistive-tech
+- Query: adhd accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Overview of accessibility tools for ADHD and learning differences, including text-to-speech, speech-to-text, word prediction, screen masking, annotation, and document-accessibility features.
+
+### Everyday Technology Practices of Adults with ADHD
+
+- URL: http://dl.acm.org/doi/10.1145/3797867.3829014
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: accessibility-assistive-tech
+- Query: adhd accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Research publication on technology practices and assistive-technology design for adults with ADHD, discussing productivity apps, time tracking, digital therapeutics, calendars, reminders, and task organization.
+
+### Everyday Technology Practices of Adults with ADHD: Insights for Assistive Technology Design
+
+- URL: https://dl.acm.org/doi/full/10.1145/3797867.3829014
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: accessibility-assistive-tech
+- Query: adhd accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: ACM research paper examining how adults with ADHD use productivity apps, time-tracking devices, gamified interventions, and digital therapeutics, with implications for assistive-technology design.

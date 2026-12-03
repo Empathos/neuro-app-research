@@ -1468,3 +1468,23 @@
 - Query: adhd daily-living neurodivergent app research pass 502
 - Found: 2026-11-30
 - Description: Official iOS listing for a flexible ADHD and neurodivergent planning system focused on everyday organization and task management.
+
+### ADHD Easy-Do for iOS
+
+- URL: https://apps.apple.com/gh/app/adhd-easy-do-your-adhd-planner/id6476637209
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: daily-living
+- Query: adhd daily-living neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: iOS version of an ADHD and neurodivergent daily planner focused on flexible organization, task management, and reducing overwhelm.
+
+### Vorsatz
+
+- URL: https://github.com/kirkron/vorsatz-app
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: daily-living
+- Query: adhd daily-living neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Free, open-source Android daily planner that encourages planning before using distracting apps; designed with ADHD, autism, and executive dysfunction in mind.

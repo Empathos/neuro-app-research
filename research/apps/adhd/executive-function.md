@@ -1618,3 +1618,53 @@
 - Query: adhd executive-function neurodivergent app research pass 502
 - Found: 2026-12-02
 - Description: App built around executive-function support for people with ADHD, autism, and specific learning difficulties, including planning, prioritization, task initiation, and follow-through.
+
+### Diverge - Productivity for Neurodivergent Minds
+
+- URL: https://www.getdiverge.com/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A productivity app for neurodivergent users that supports capturing thoughts, organizing tasks by energy level, and managing work with less overwhelm.[1]
+
+### NeuroFlow
+
+- URL: https://www.neuroalignpm.com/about
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A neurodivergent-focused productivity tool offering AI support, accessibility-oriented themes, and features intended for ADHD, autism, OCD, dyslexia, sensory sensitivity, and executive-function challenges.[7]
+
+### BRIEF2 Adult Version
+
+- URL: https://www.parinc.com/products/BRIEF2A
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Professional assessment of adult executive functioning and self-regulation using self-report and informant forms for ages 1899.
+
+### BRIEF2
+
+- URL: https://www.parinc.com/products/BRIEF-2
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Professional executive-function assessment for children and adolescents, with parent, teacher, and self-report forms and ADHD-related reporting options.
+
+### BDEFS-CA Independent Validation Study
+
+- URL: https://journals.sagepub.com/doi/full/10.1177/1087054719869834
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Peer-reviewed study evaluating the Barkley Deficits of Executive Functioning Scale for children and adolescents as an executive-dysfunction and ADHD screening measure.

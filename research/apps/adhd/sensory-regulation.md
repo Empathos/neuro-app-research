@@ -1488,3 +1488,23 @@
 - Query: adhd sensory-regulation neurodivergent app research pass 501
 - Found: 2026-12-02
 - Description: Official product information for a sensory-regulation app aimed at autistic and ADHD adults and others affected by sensory or emotional triggers.
+
+### NeuroAdapt ZONE
+
+- URL: https://apps.apple.com/mz/app/neuroadapt-zone/id6761205914
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: An energy and stimulation tracker for autistic and ADHD adults, with check-ins, guided resets, sensory-demand reflections, and recovery tracking.
+
+### SPD Helper
+
+- URL: https://www.danielrosehill.com/projects/spd-helper/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A public project providing nonjudgmental guidance and accommodation strategies for sensory-processing difficulties associated with ADHD, autism, and related neurodivergence.

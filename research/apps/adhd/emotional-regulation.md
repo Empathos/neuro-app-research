@@ -1688,3 +1688,23 @@
 - Query: adhd emotional-regulation neurodivergent app research pass 501
 - Found: 2026-12-02
 - Description: App designed with psychology professionals to support ADHD, autism, and other neurodivergent experiences. It helps users record difficult moments, identify triggers, and choose regulation strategies.
+
+### Anchor: ADHD
+
+- URL: https://apps.apple.com/us/app/anchor-adhd/id6779025432
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: ADHD app featuring mood, energy, and motivation check-ins alongside lessons covering emotional regulation, relationships, and focus.[4]
+
+### Anchorly: ADHD Companion
+
+- URL: https://apps.apple.com/be/app/anchorly-adhd-companion/id6762073825
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: ADHD companion with mood and energy check-ins, RSD journaling prompts, emotional-dysregulation tracking, focus support, and habit tools.
