@@ -908,3 +908,13 @@
 - Query: general emotional-regulation neurodivergent app research pass 501
 - Found: 2026-12-02
 - Description: A low-stimulation ADHD and autism support app offering a regulation library, daily check-ins, mind dumps, focus tools, reminders, and other features for navigating overwhelming tasks and situations.
+
+### Calm Steps
+
+- URL: https://apps.apple.com/ca/app/calm-steps/id6755076182
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Emotional-regulation and behavioral-support app for neurodiverse children and caregivers, with emotion check-ins, guided regulation activities, tracking, and pattern summaries.

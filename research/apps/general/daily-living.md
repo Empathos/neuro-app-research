@@ -1048,3 +1048,23 @@
 - Query: general daily-living neurodivergent app research pass 501
 - Found: 2026-12-02
 - Description: Daily planner for neurodivergent adults featuring time-blocked schedules from morning through evening and task checkoffs.
+
+### Timeline Task Manager
+
+- URL: https://github.com/Bmaximo93/timeline-task-manager
+- Source: perplexity-sonar
+- Condition: general
+- Support category: daily-living
+- Query: general daily-living neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: An open-source visual time-management web app for planning daily tasks, developed with ADHD, autism, and executive-function needs in mind.
+
+### Visual Schedule App for Kids with Autism and ADHD
+
+- URL: https://visual-schedule.app/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: daily-living
+- Query: general daily-living neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Visual daily-schedule tool for autism, ADHD, and focus challenges, available on iPhone, iPad, and Mac without requiring an account.

@@ -1188,3 +1188,33 @@
 - Query: general caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-12-02
 - Description: University of Melbourne repository document offering clinician guidance for caring for neurodivergent patients, including communication preferences and caregiver involvement.
+
+### My Virtual Carer
+
+- URL: https://apps.apple.com/us/app/my-virtual-carer-care-app/id6746683716
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Care coordination app for families, carers, and care providers, with daily routines, monitoring, coordination, emergency alerts, and support for neurodivergent children.
+
+### Social Spectrum
+
+- URL: https://apps.apple.com/gb/app/social-spectrum/id6473112455
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Community-driven app connecting families, caregivers, therapists, and advocates of neurodiverse children.
+
+### BRIDGES Engage
+
+- URL: https://play.google.com/store/apps/details?id=com.neuroai.bridges&hl=en_CA
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Clinician- and neurodiversity-expert-developed app for parents and caregivers of autistic children, offering routine-building tools and practical daily guidance.

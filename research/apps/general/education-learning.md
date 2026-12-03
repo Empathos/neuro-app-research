@@ -999,16 +999,6 @@
 - Found: 2026-11-10
 - Description: Accessibility-oriented education tools including Microsoft To Do for organization and reminders and Edge Reading View for reducing distractions and cognitive load.[1]
 
-### Enabled Learning
-
-- URL: https://apps.apple.com/jp/app/enabled-learning/id1592818973?l=en-US
-- Source: perplexity-sonar
-- Condition: general
-- Support category: education-learning
-- Query: general education-learning neurodivergent app research pass 501
-- Found: 2026-11-10
-- Description: Mobile app for neurodivergent and physically disabled college and university students, providing resource discovery and community chat.[8]
-
 ### Enara
 
 - URL: https://apps.apple.com/br/app/myenara/id6739212139?l=en-GB
@@ -1518,3 +1508,23 @@
 - Query: general education-learning neurodivergent app research pass 501
 - Found: 2026-12-01
 - Description: Public overview of educational apps supporting organization, focus, communication, stress management, and self-paced learning.
+
+### Otsimo Special Education
+
+- URL: https://apps.apple.com/be/app/otsimo-special-education-1/id1084723774
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Educational game app supporting learners with autism, ADHD, learning disorders, Down syndrome, speech impairments, and other special needs.
+
+### ATB Special Education
+
+- URL: https://play.google.com/store/apps/details?id=com.hms.atbspecialedu
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Google Play learning companion intended to support special education for children with dyslexia, dysgraphia, dyscalculia, ADHD, and autism.
