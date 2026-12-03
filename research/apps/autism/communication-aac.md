@@ -1528,3 +1528,53 @@
 - Query: autism communication-aac neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: AAC app for autistic children that supports expressing wants, feelings, and needs; available for iOS and Android.
+
+### Unity AAC App
+
+- URL: https://unityaacapp.com/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: communication-aac
+- Query: autism communication-aac neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Research-based Minspeak vocabulary system offering a scalable AAC platform from early communication through complex language, powered by PRC-Saltillo.[8]
+
+### GadAAC
+
+- URL: https://apps.apple.com/pl/app/gadaac/id6764790001
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: communication-aac
+- Query: autism communication-aac neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Free picture-based AAC app for children and adults with autism or limited speech, including custom photo tiles, visual schedules, First/Then boards, accessibility labels, and high-contrast mode.
+
+### Eloquia
+
+- URL: https://apps.apple.com/ie/app/eloquia/id6762588227
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: communication-aac
+- Query: autism communication-aac neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: AAC communicator designed for autistic and neurodivergent people, families, therapists, and care teams.[6]
+
+### Pictoly
+
+- URL: https://apps.apple.com/ca/app/pictoly/id6760681394
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: communication-aac
+- Query: autism communication-aac neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Visual-support app offering pictogram-based routines and simplified communication for children, neurodivergent individuals, and nonspeaking users.
+
+### NeuroTranslator
+
+- URL: https://apps.apple.com/af/app/neurotranslator/id6738707094
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: communication-aac
+- Query: autism communication-aac neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: iPhone app designed to support communication between autistic, ADHD, AuDHD, and neurotypical users through text, speech, and social-context translation.

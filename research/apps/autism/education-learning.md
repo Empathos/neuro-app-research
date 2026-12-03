@@ -1399,16 +1399,6 @@
 - Found: 2026-11-12
 - Description: Sensory-friendly early-learning app with structured activities for attention, listening, matching, counting, shape recognition, and cognitive development.
 
-### Noggin Labs
-
-- URL: https://github.com/Noggin-Labs
-- Source: perplexity-sonar
-- Condition: autism
-- Support category: education-learning
-- Query: autism education-learning neurodivergent app research pass 501
-- Found: 2026-11-12
-- Description: GitHub organization developing an adaptive educational platform focused on accessible, individualized learning for neurodivergent children.
-
 ### Divergo: Autism Work & School App
 
 - URL: https://apps.apple.com/us/app/divergo-autism-work-school/id6819078850
@@ -1588,3 +1578,93 @@
 - Query: autism education-learning neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Reading-support app offering multiple reading modes and AI study tools for ADHD, dyslexia, and neurodivergent readers.
+
+### Educational Apps for Neurodivergent Learners
+
+- URL: https://www.neuronavigation.org/post/top-10-educational-apps-for-neurodivergent-learners
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Public overview of educational apps supporting neurodivergent learners, including speech and language development, visual time management, and structured routines.
+
+### Autism Learning / Calm Learning Hub
+
+- URL: https://github.com/prawalpokharel/Autism-learning
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research and demonstration repository for an AI-assisted, structured, sensory-aware learning system intended to improve accessibility for autistic learners.
+
+### Neurodivergent Minds
+
+- URL: https://neurodivergentminds.com/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Resource hub for families, educators, and professionals offering evidence-informed neurodivergent learning tools, worksheets, coaching materials, and the PDA-friendly Back on Track app.
+
+### Awesome Neurodivergent Learning Tools
+
+- URL: https://github.com/allinclusivetutoring/awesome-neurodivergent-learning/blob/main/README.md
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Curated GitHub list of open-source tools, methodologies, and resources for neurodivergent learners, educators, and parents.
+
+### Noggin
+
+- URL: https://github.com/NCCL-Research/Noggin/blob/main/README.md
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open-source adaptive learning platform designed around flexible pacing, predictable navigation, clear instructions, and individualized educational experiences.
+
+### Floreo
+
+- URL: https://www.nimh.nih.gov/funding/sbir/floreo-virtual-reality-learning-tools-to-help-individuals-with-autism
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Virtual-reality learning app for teaching science-based social and communication skills to autistic individuals; the NIMH page notes use in schools, therapy practices, and research studies.
+
+### Autism ADHD Games
+
+- URL: https://apps.apple.com/lu/app/autism-adhd-games/id6757896431
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Sensory, communication, focus, emotional-learning, fine-motor, calming, and educational games for autistic and other neurodivergent children.
+
+### Jade  Learning Through Play
+
+- URL: https://apps.apple.com/ee/app/jade-learning-through-play/id1473169233
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: iOS learning-through-play app for children ages 311, supporting attention, auditory memory, reasoning, emotional recognition, and learning for autism and other developmental differences.
+
+### EMPOWER Project
+
+- URL: https://cordis.europa.eu/article/id/466202-how-digital-games-helped-neurodivergent-pupils-focus
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: education-learning
+- Query: autism education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: EU-funded research and development project using game-based activities, teacher-support tools, and optional sensors to address learning barriers for children with neurodevelopmental disorders.

@@ -1148,3 +1148,173 @@
 - Query: autism emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Picture-based routine app for autistic and ADHD children ages 316, supporting visual schedules, transitions, sensory needs, and emotional regulation.
+
+### Mightier
+
+- URL: https://www.mightier.com/autism/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: Digital intervention using gameplay to help children with autism practice coping strategies and emotional regulation.[10]
+
+### NeuroCoach
+
+- URL: https://play.google.com/store/apps/details?id=com.neurocoach.app&hl=en_NZ
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-25
+- Description: A mobile app offering in-the-moment support for ADHD, autism, sensory overload, meltdowns, emotional dysregulation, and parenting stress, with pattern tracking over time.[8]
+
+### wNDerful App
+
+- URL: https://www.wnderful.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Emotional-regulation and connection app for neurodivergent people, including autistic and ADHD users.
+
+### Rainbow of Emotions App
+
+- URL: https://rainbowofemotions.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Supports emotion identification, interoception, intensity tracking, personalized regulation strategies, and reflection for children, adolescents, and adults, including neurodivergent users.
+
+### Mood Toolbox
+
+- URL: https://apps.apple.com/ca/app/mood-toolbox/id1342614348
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: App with games and tips for emotional intelligence and regulation, designed in part for children with autism and special educational needs.
+
+### Autism Emotions
+
+- URL: https://apps.apple.com/hu/app/autism-emotions/id6774178082
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Visual, parent-guided app for children to identify emotions, connect feelings with body needs, express needs through AAC-style tiles, and practice calming communication.
+
+### Verenigma for Autism
+
+- URL: https://www.verenigma.com/for-autism
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Emotional-regulation app for autistic and AuDHD users that uses affect labeling and voice recordings to support emotional insight, communication, and meltdown reduction.
+
+### KeepCalm Digital Mental Health Application
+
+- URL: https://pubmed.ncbi.nlm.nih.gov/39441712/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research-backed digital mental-health application co-developed for children on the autism spectrum, combining wearable biosensing with support for emotion regulation.
+
+### Stress Autism Mate App Study
+
+- URL: https://pubmed.ncbi.nlm.nih.gov/40917248/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Research record for the Stress Autism Mate app, which supports stress recognition, structured self-monitoring, personalized coping suggestions, and self-regulation among autistic adults.
+
+### WellBe: Smartwatch Application for Neurodivergent Adults Emotional Regulation
+
+- URL: https://academic.oup.com/iwc/advance-article-abstract/doi/10.1093/iwc/iwag027/8703888
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Research-led smartwatch application exploring personalized emotional-regulation support for neurodivergent adults, including everyday use, reflection, and social-support needs.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: In-the-moment support app for autism, ADHD, and other neurodivergent experiences; helps users record difficult moments, identify triggers, and choose regulation strategies.
+
+### Foxtale App
+
+- URL: https://www.autism.org.uk/autism-services-directory/foxtale-app-emotion-journalling-and-lessons
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Story-driven emotion-journaling and self-care game designed for a neurodivergent audience, with lessons focused on understanding and managing feelings.
+
+### An Empirical Study of a Virtual Self-Regulation Tool
+
+- URL: https://dl.acm.org/doi/10.1145/3800424.3800446
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Research lead on a browser-based virtual fidget tool designed to support self-regulation, attention, and emotional regulation during cognitively demanding activities.
+
+### NeuroMind
+
+- URL: https://play.google.com/store/apps/details?id=com.patriciocastro.neuromind&hl=en&gl=dk
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Android support app for autistic and other neurodivergent users with a crisis toolkit, guided breathing, grounding, ambient sounds, planning, and communication tools.
+
+### Emotion regulation app for school inclusion
+
+- URL: https://orbi.uliege.be/handle/2268/248470
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Tablet application designed to help adolescents with autism self-regulate emotions in inclusive classrooms; evaluated over three months in a school setting.
+
+### Participatory technology for autistic emotion regulation
+
+- URL: https://link.springer.com/content/pdf/10.1007/s10803-021-05392-z.pdf
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Participatory study examining how technology, including physiological sensing and wearable systems, can support emotion awareness and regulation for autistic people.
+
+### Superheroe participatory biofeedback system
+
+- URL: https://dl.acm.org/doi/10.1145/3803784.3816852
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: emotional-regulation
+- Query: autism emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Participatory biofeedback system using pictorial self-report, personalized avatars, and creative activity to explore emotional regulation for neurodivergent users.

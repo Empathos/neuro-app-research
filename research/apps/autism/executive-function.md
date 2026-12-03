@@ -1548,3 +1548,43 @@
 - Query: autism executive-function neurodivergent app research pass 502
 - Found: 2026-11-22
 - Description: Community-based support system for planning, motivation, follow-through, shutdown days, and gentle body doubling, including a free low-pressure executive-function starter kit.
+
+### Differently: ADHD Productivity
+
+- URL: https://www.microsoft.com/de-lu/p/differently-adhd-productivity/9pj84m2zpmt9
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: executive-function
+- Query: autism executive-function neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: Windows task manager and focus timer designed for ADHD and other neurodivergent brains, emphasizing task initiation, sustained attention, and time awareness.
+
+### Brain.fm Neurodivergent Productivity Tools
+
+- URL: https://www.brain.fm/blog/neurodivergent-productivity-tools-adhd
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: executive-function
+- Query: autism executive-function neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: Official overview of Brain.fm's functional-audio focus tools and ADHD-oriented settings for sustained attention and productivity support.
+
+### Booost: Executive Function App for ADHD and Autism
+
+- URL: https://www.booosteducation.com/blog/booost-and-executive-function
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: executive-function
+- Query: autism executive-function neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Product page describing an app designed around executive-function needs, including those associated with ADHD, autism, and learning differences.
+
+### Get Ready with Me
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: executive-function
+- Query: autism executive-function neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Android app focused on executive functioning for neurodivergent teens and adults, including users with ADHD, autism, AuDHD, anxiety, and twice-exceptionality.[7]

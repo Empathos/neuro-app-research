@@ -1318,3 +1318,93 @@
 - Query: autism sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-24
 - Description: Sensory-friendly child companion combining calm learning, AAC, and daily routines for autistic and sensory-sensitive children.[10]
+
+### SensoryMe Web App
+
+- URL: https://my.sensoryme.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: Direct access to the SensoryMe sensory-experience management web application.
+
+### GoRegulate
+
+- URL: https://play.google.com/store/apps/details?id=ca.goregulate.app
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: Clinically informed Android app for neurodivergent children, families, and care circles, combining communication boards, regulation tools, movement breaks, and co-regulation features.
+
+### Sensory Regulation Tools
+
+- URL: https://neuroinclusiveessentials.com/collections/sensory-regulation-tools
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Public collection of sensory-regulation tools for neuroinclusive support, offering product leads relevant to tactile, proprioceptive, and calming needs.
+
+### NeuroNest - SEND
+
+- URL: https://play.google.com/store/apps/details?id=com.neuronest.send&pcampaignid=web_share
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Google Play app offering breathing exercises, grounding prompts, fidget animations, visual timers, and sensory-filtered venue discovery for neurodivergent people and supporters.
+
+### NuroTok
+
+- URL: https://nurotok.co.uk/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Sensory regulation and digital-wellbeing app designed with neurodivergent adults in mind to help users control sensory input and pause when screens become overwhelming.
+
+### PY-GAMEE
+
+- URL: https://github.com/KHUSHITYAGII/PY-GAMEE
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open-source PyGame project designed as an autism-friendly interactive educational game, including features intended to support emotional regulation.
+
+### Neurodiversity Tools & Products
+
+- URL: https://neurodiversepeople.com/tools.html
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Curated resource page covering sensory-regulation supports such as noise reduction, sound masking, weighted blankets, and related autism and ADHD tools.
+
+### Sensory Regulation Worksheet
+
+- URL: https://therapistassist.app/resources/sensory-regulation-worksheet
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Printable sensory-regulation worksheet for tracking sensory needs and supporting structured reflection, with relevance to autism and ADHD contexts.
+
+### SHIFT - Regulate & Reset
+
+- URL: https://apps.apple.com/az/app/shift-regulate-reset/id6759524862
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: sensory-regulation
+- Query: autism sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Regulation app designed for autistic, ADHD, and other neurodivergent users, with modes for sensory overload, spiraling thoughts, and emotional dysregulation.

@@ -1268,3 +1268,153 @@
 - Query: autism caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Autism-adapted app-based anxiety-management intervention developed with autistic people and evaluated in a feasibility study.
+
+### KeyAide for Clinicians
+
+- URL: https://www.keyaide.ai/for-clinicians
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Trauma-informed AI companion for caregivers of neurodivergent children, with outreach to developmental pediatricians, therapists, psychologists, and other clinicians for feedback and research conversations.
+
+### AUVIE
+
+- URL: https://www.auvie.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Life-skills platform for neurodivergent children and teens, offering practical tools and clinician-written resources for families and supporting adults.
+
+### ECHO Autism Communities  Tools for Professionals
+
+- URL: https://echoautism.org/resources-search/tools-for-professionals/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Professional resource hub including an autism best-practice clinician support checklist and related tools for improving care.
+
+### Smartautism Smartphone App
+
+- URL: https://mental.jmir.org/2021/9/e27803
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Caregiver-focused smartphone app providing questions and feedback to support parents of children with autism between medical appointments.
+
+### Leveraging Feedback From Autistic Adults to Develop an App to Access Healthcare Services
+
+- URL: https://link.springer.com/content/pdf/10.1007/s10882-025-10017-9.pdf
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Co-design research for an autistic-adult healthcare-access app, including neurodivergent-affirming provider filters, accommodations support, healthcare information, and appointment resources.
+
+### Infrastructuring Neurodiversity Publics: Co-Design of an App
+
+- URL: https://sjdr.se/articles/10.16993/sjdr.1138
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Participatory-action-research study exploring co-design of an application involving autistic people and neurodiversity-oriented public support.
+
+### PowerSpeak
+
+- URL: https://www.powerspeak.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: AAC app for autistic and nonspeaking users with dedicated SLP and caregiver tools for vocabulary management, usage review, and communication goals.[4]
+
+### Seva
+
+- URL: https://myseva.ai/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: AI care-coordination app for autism and ADHD that connects information from home, school, therapy, and clinical settings while controlling access for collaborators.[9]
+
+### GeniAuti
+
+- URL: https://dl.acm.org/doi/pdf/10.1145/3512939?download=true
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Caregiver behavior-tracking system designed to support systematic recording and data-informed discussions with clinical experts.
+
+### Mobile Stress Assessment and Management System
+
+- URL: https://dl.acm.org/doi/10.1007/978-3-032-31285-3_41
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Human-centered mobile application research for stress self-assessment and management involving neurodivergent users and caregivers.
+
+### BeeHop
+
+- URL: https://beehop.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Neurodivergent-child support app focused on communication, feelings check-ins, visual routines, a Calm Corner, talking picture cards, and parent notes that can be converted into reports for schools or health professionals.
+
+### Actually-Autistic-Developers Neurodiversity Resources
+
+- URL: https://github.com/Actually-Autistic-Developers/neurodiversity-resources
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Public GitHub collection of neurodiversity resources, including autistic-led materials, research-related resources, support groups, and community-oriented references.
+
+### Autistic Collaboration Knowledge Repository
+
+- URL: https://autcollab.org/knowledge-repository/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Autistic-led knowledge repository centered on autistic culture, lived experience, participatory research, peer support, and co-created support models for autistic and otherwise neurodivergent people.
+
+### Modern Village
+
+- URL: https://www.modernvillage.app/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Family-support platform for neurodivergent children that emphasizes consistent strategies across home and school and includes clinician involvement.
+
+### Pilot of an AI-Enabled Autism Caregiver Support Tool
+
+- URL: https://clinicaltrials.gov/study/NCT07821619
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: caregiver-clinician
+- Query: autism caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Clinical-trial lead for a prospective pilot evaluating an AI-enabled autism caregiver-support tool developed with caregiver, clinician, educator, and community input.

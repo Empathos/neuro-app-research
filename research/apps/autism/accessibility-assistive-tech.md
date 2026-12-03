@@ -1388,3 +1388,153 @@
 - Query: autism accessibility-assistive-tech neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Assistive communication app using pictures and text for children and adults with autism, speech difficulties, and related conditions.
+
+### Spoken AAC
+
+- URL: https://spokenaac.com/assistive-tech-for-autism/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: AAC and assistive-technology lead featuring Spoken Tap to Talk and other tools for communication and daily support.
+
+### Assistive Technology for Autism Spectrum Disorder
+
+- URL: https://top5accessibility.com/blog/assistive-technology-for-autism-spectrum-disorder-asd/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Overview of autism assistive technology, including speech-generating devices, adaptive input devices, sensory supports, accessibility overlays, and educational software.
+
+### Assistive Technology and Apps to Support Learners with Autism
+
+- URL: https://www.ldonline.org/ld-topics/assistive-technology/assistive-technology-and-apps-support-learners-autism
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Educational assistive-technology resource covering mobile apps, wearable technology, and an app matrix for learners on the autism spectrum.
+
+### Autism Today: Apps for the Neurodiverse Community
+
+- URL: https://www.autismtoday.com/apps-for-neurodiverse-community/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Publicly curated collection of apps across communication, productivity, emotional wellbeing, sensory regulation, and social connection.
+
+### Voiceitt
+
+- URL: https://voiceitt.com
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Speech-recognition technology intended to make speech differences easier for other people and voice interfaces to understand.
+
+### Autism and Assistive Technology Resources
+
+- URL: https://atp.nebraska.gov/resource-tags/autism
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Nebraska Assistive Technology Partnership resource index covering AAC, visual strategies, executive functioning, accessible educational materials, iOS apps, and autism-related assistive technology.
+
+### Bridging Apps: Autism Assistive Technology Items of Interest
+
+- URL: https://bridgingapps.org/autism-assistive-technology-items-of-interest/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Public roundup of autism-related apps and assistive tools, including scheduling apps, Avaz AAC, calming resources, and social-emotional learning tools.
+
+### Assistive Technology for Autism: Tools That Help Kids
+
+- URL: https://www.autism360.com/assistive-technology-for-autism/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Survey of AAC, visual schedules, sensory tools, learning apps, speech-practice apps, and the VARA autism-support app.
+
+### Cboard
+
+- URL: https://cboard.io/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Open-source augmentative and alternative communication (AAC) system with text-to-speech support, available as a browser-based progressive web app.
+
+### Voiceitt
+
+- URL: https://voiceitt.com/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Speech-recognition technology intended to help people with speech differences communicate through voice-controlled interfaces.
+
+### Assistive technology tools for autism  Speechify
+
+- URL: https://speechify.com/blog/what-are-assistive-technology-tools-autism/
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Overview of text-to-speech, OCR, audiobooks, AAC, visual schedules, and other communication and daily-living accessibility tools.
+
+### CLAWrity
+
+- URL: https://github.com/SudheerNaraharisetty/CLAWrity
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Open-source support skill for ADHD, autism, and AuDHD, offering body doubling, task decomposition, transition help, sensory breaks, social scripting, and celebration modes.
+
+### Accessabilitee
+
+- URL: https://apps.apple.com/us/app/accessabilitee/id6759537476
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: App Store listing for an accessibility app designed for dyslexia, autism, and other neurodivergent conditions, including enlarged text support.
+
+### GitHub Neurodiversity Topic
+
+- URL: https://github.com/topics/neurodiversity?l=dart
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Public repository collection featuring tools such as Neurohelp, a local-first Flutter app intended to break overwhelming tasks into smaller steps for neurodivergent users.
+
+### AAC Communication Board Multi
+
+- URL: https://apps.apple.com/sg/app/aac-communication-board-multi/id6756518817
+- Source: perplexity-sonar
+- Condition: autism
+- Support category: accessibility-assistive-tech
+- Query: autism accessibility-assistive-tech neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Offline communication-board app for autism, speech delays, and communication challenges, offering text-to-speech and customizable boards.
