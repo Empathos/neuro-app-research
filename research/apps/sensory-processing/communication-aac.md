@@ -539,16 +539,6 @@
 - Found: 2026-07-09
 - Description: Conversational AI platform for PDF tools, LaTeX editing, and document productivity.
 
-### FolatheDuckofDuckingburg/PenPal
-
-- URL: https://github.com/FolatheDuckofDuckingburg/PenPal
-- Source: github-search
-- Condition: sensory-processing
-- Support category: communication-aac
-- Query: sensory processing communication support app
-- Found: 2026-08-02
-- Description: An adaptive, social-first language learning platform designed specifically for learners with dyslexia, English as a Second Language and visual processing differences.
-
 ### shangyanting56-web/cityflow-5120-team18
 
 - URL: https://github.com/shangyanting56-web/cityflow-5120-team18
@@ -788,16 +778,6 @@
 - Query: sensory-processing communication-aac neurodivergent app research pass 502
 - Found: 2026-10-26
 - Description: Text-based AAC app that converts typed or preset phrases into speech for users with temporary or ongoing speech difficulties.
-
-### PRC-Saltillo Compatible Apps Documentation
-
-- URL: https://documentation.prc-saltillo.com/docs/related-app-manuals
-- Source: perplexity-sonar
-- Condition: sensory-processing
-- Support category: communication-aac
-- Query: sensory-processing communication-aac neurodivergent app research pass 501
-- Found: 2026-10-28
-- Description: Official documentation hub covering AAC products including TouchChat, Unity AAC, and Dialogue AAC for people who have difficulty speaking.
 
 ### AAC App Guide
 

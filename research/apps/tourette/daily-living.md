@@ -648,3 +648,23 @@
 - Query: tourette daily-living neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Visual daily-planning and learning app designed for diverse cognitive profiles, including ADHD and autism, with executive-function support.
+
+### CLAWrity
+
+- URL: https://github.com/SudheerNaraharisetty/CLAWrity
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: daily-living
+- Query: tourette daily-living neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Public GitHub project describing an OpenClaw skill designed as a neurodivergent-friendly companion for ADHD, autism, and AuDHD support.
+
+### Neurodiversity GitHub topic
+
+- URL: https://github.com/topics/neurodiversity?l=dart
+- Source: perplexity-sonar
+- Condition: tourette
+- Support category: daily-living
+- Query: tourette daily-living neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Public repository index containing neurodivergence-focused projects, including Neurohelp, a Flutter app intended to break overwhelming tasks into smaller steps with a local-first, non-gamified approach.

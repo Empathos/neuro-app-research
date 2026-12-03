@@ -779,16 +779,6 @@
 - Found: 2026-10-24
 - Description: Public programme hub featuring neurodiversity education initiatives, including the Brainy App and educator-oriented tools for inclusive education, IEP development, training, and collaboration between schools and families.
 
-### Type2Learn
-
-- URL: https://lablab.ai/ai-hackathons/nativebuilder-build-without-limits/type2learn/type2learn-adaptive-learning-for-every-mind
-- Source: perplexity-sonar
-- Condition: general
-- Support category: education-learning
-- Query: general education-learning neurodivergent app research pass 502
-- Found: 2026-10-24
-- Description: Accessibility-first nonprofit learning platform for neurodivergent learners, developed as a functioning product during a public hackathon.
-
 ### GitHub Neurodiversity Topic
 
 - URL: https://github.com/topics/neurodiversity?o=desc&s=stars
@@ -1008,16 +998,6 @@
 - Query: general education-learning neurodivergent app research pass 501
 - Found: 2026-11-10
 - Description: Accessibility-oriented education tools including Microsoft To Do for organization and reminders and Edge Reading View for reducing distractions and cognitive load.[1]
-
-### Enabled Learning
-
-- URL: https://apps.apple.com/jp/app/enabled-learning/id1592818973?l=en-US
-- Source: perplexity-sonar
-- Condition: general
-- Support category: education-learning
-- Query: general education-learning neurodivergent app research pass 501
-- Found: 2026-11-10
-- Description: Mobile app for neurodivergent and physically disabled college and university students, providing resource discovery and community chat.[8]
 
 ### Enara
 
