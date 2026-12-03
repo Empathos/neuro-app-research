@@ -1228,3 +1228,53 @@
 - Query: general executive-function neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: App built by and for neurodivergent people that helps users process how they feel and identify one manageable next action.
+
+### Tiimo: Daily To-Do List
+
+- URL: https://apps.apple.com/gy/app/tiimo-daily-to-do-list/id1480220328
+- Source: perplexity-sonar
+- Condition: general
+- Support category: executive-function
+- Query: general executive-function neurodivergent app research pass 502
+- Found: 2026-11-25
+- Description: Official App Store listing for Tiimo, featuring visual routines, gentle reminders, AI planning, and task prioritization designed to support executive function.
+
+### ParaCortex
+
+- URL: https://paracortexapp.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: executive-function
+- Query: general executive-function neurodivergent app research pass 501
+- Found: 2026-11-27
+- Description: Productivity app designed as external executive-function support for ADHD and neurodivergent users.
+
+### HYYPA Focus
+
+- URL: https://www.hyypa.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: executive-function
+- Query: general executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Neurodivergent productivity app focused on selecting top priorities, matching tasks to energy levels, and using focus timers.
+
+### WhisperPlan
+
+- URL: https://www.whisperplan.app/productivity-for-neurodivergent
+- Source: perplexity-sonar
+- Condition: general
+- Support category: executive-function
+- Query: general executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: iOS productivity app intended to reduce executive-function demands through flexible, neurodiversity-affirming planning.
+
+### MyADHD
+
+- URL: https://apps.apple.com/fr/app/myadhd/id6753119682?l=en-GB
+- Source: perplexity-sonar
+- Condition: general
+- Support category: executive-function
+- Query: general executive-function neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: ADHD-focused productivity app with task management, focus timer, body doubling, reminders, analytics, and support for executive dysfunction and time blindness.[5]

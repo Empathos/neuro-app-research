@@ -828,3 +828,93 @@
 - Query: general emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-23
 - Description: iOS tracker for ADHD/AuDHD burnout patterns, energy monitoring, emotional-reset guidance, somatic grounding, and regulation support.
+
+### wNDerful App
+
+- URL: https://www.wnderful.app/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Emotional-regulation and connection app for neurodivergent people, including users with autism, ADHD, dyspraxia, dyscalculia, dyslexia, and sensory-processing differences.
+
+### Rainbow of Emotions App
+
+- URL: https://rainbowofemotions.app/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Customizable, neuro-affirming tool for identifying emotions, noticing body cues, understanding intensity, selecting regulation strategies, and reflecting on outcomes.
+
+### Mindum
+
+- URL: https://mindum.app/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: Emotion, energy, and focus tracker aimed at neurodivergent and hypersensitive people, with tools for recognizing and regulating patterns.
+
+### CoRegulate
+
+- URL: https://coregulateadhd.com/about
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: ADHD-oriented emotional-regulation app offering therapeutic tools, guided meditations, and techniques tailored for neurodivergent needs.
+
+### Lenomir ADHD
+
+- URL: https://peerpush.com/p/lenomir-xdnm
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: An emotional-regulation and self-reflection app designed for ADHD, neurodivergent, highly sensitive, and emotionally overwhelmed users.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: In-the-moment support app for ADHD, autism, and neurodivergent wellbeing that helps users record difficult moments, identify triggers, and reflect on regulation strategies.
+
+### Cogs Mental Wellbeing Coach
+
+- URL: https://apps.apple.com/sn/app/cogs-mental-wellbeing-coach/id1659678971
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: A neurodivergent-designed wellbeing app with chat-based support, stimming features, self-regulation tools, and practical strategies for managing overwhelming emotions.
+
+### NeuroNavigate
+
+- URL: https://apps.apple.com/us/app/neuronavigate/id6803172369
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: A low-stimulation ADHD and autism support app offering a regulation library, daily check-ins, mind dumps, focus tools, reminders, and other features for navigating overwhelming tasks and situations.
+
+### Calm Steps
+
+- URL: https://apps.apple.com/ca/app/calm-steps/id6755076182
+- Source: perplexity-sonar
+- Condition: general
+- Support category: emotional-regulation
+- Query: general emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Emotional-regulation and behavioral-support app for neurodiverse children and caregivers, with emotion check-ins, guided regulation activities, tracking, and pattern summaries.

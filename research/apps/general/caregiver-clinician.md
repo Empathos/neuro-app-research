@@ -1068,3 +1068,153 @@
 - Query: general caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Parent-focused ABA support app featuring clinician-recommended lessons and clinician monitoring of child progress.
+
+### NeuroNAV
+
+- URL: https://github.com/NeuroN-V/NeuroNAV
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: Open-source neurodiversity support agent that turns ADHD-related needs into actionable strategies, checks in on patterns, and connects users with support.
+
+### Seva
+
+- URL: https://myseva.ai/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Care-coordination app for autism and ADHD that connects information across home, school, therapy, and clinic while enabling controlled sharing with clinicians, educators, and family.
+
+### AUVIE
+
+- URL: https://www.auvie.app/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Life-skills platform for neurodivergent children and teens, offering practical tools for parents and clinician-written resources covering autism, ADHD, DLD, intellectual disability, FASD, and other neurotypes.
+
+### AutiCare
+
+- URL: https://www.auticarehealth.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: Digital autism-support platform connecting parents, clinicians, and support professionals through secure messaging, shared notes, scheduling, and progress tracking.
+
+### SocialMindAutism
+
+- URL: https://socialmindautism.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: Training platform using personalized video feedback to help therapists and caregivers support communication for children with autism.
+
+### KeyAide for Clinicians
+
+- URL: https://www.keyaide.ai/for-clinicians
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-27
+- Description: Trauma-informed AI companion intended to help clinicians support caregivers of children with autism, ADHD, sensory differences, and executive-function challenges between appointments.
+
+### SAND: Sensory Assessment for Neurodevelopmental Disorders
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8524392/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-27
+- Description: Research lead describing a clinician-administered sensory observation paired with a caregiver interview for assessing sensory reactivity in children with autism and other neurodevelopmental disorders.
+
+### NDD-ECHO
+
+- URL: https://pubmed.ncbi.nlm.nih.gov/40485664/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-11-27
+- Description: Standardized digital assessment tool designed to collect environmental, clinical, and symptom-history data collaboratively from caregivers with clinician input.
+
+### Autism Copilot
+
+- URL: https://autismcopilot.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: AI caregiver-coaching app offering immediate strategies for autism-related meltdowns, with clinician-oriented licensing and speech-language-pathologist-informed guidance.
+
+### BRAINE Open
+
+- URL: https://open.braine.digital/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-01
+- Description: Open knowledge infrastructure connecting neurodiversity research, technology, software, datasets, digital-health resources, and practical materials for professionals and families.
+
+### ECHO Autism: EDx and Canvas Dx
+
+- URL: https://formative.jmir.org/2025/1/e80733/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Caregiver mobile workflow paired with clinician training and diagnostic support for autism assessment in primary care settings.
+
+### Neurodivergent Clinician Emergency-Care Guidance
+
+- URL: https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/bbd3751e-f526-450f-ae30-497f446a404d/content
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: University of Melbourne repository document offering clinician guidance for caring for neurodivergent patients, including communication preferences and caregiver involvement.
+
+### My Virtual Carer
+
+- URL: https://apps.apple.com/us/app/my-virtual-carer-care-app/id6746683716
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Care coordination app for families, carers, and care providers, with daily routines, monitoring, coordination, emergency alerts, and support for neurodivergent children.
+
+### Social Spectrum
+
+- URL: https://apps.apple.com/gb/app/social-spectrum/id6473112455
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Community-driven app connecting families, caregivers, therapists, and advocates of neurodiverse children.
+
+### BRIDGES Engage
+
+- URL: https://play.google.com/store/apps/details?id=com.neuroai.bridges&hl=en_CA
+- Source: perplexity-sonar
+- Condition: general
+- Support category: caregiver-clinician
+- Query: general caregiver-clinician neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Clinician- and neurodiversity-expert-developed app for parents and caregivers of autistic children, offering routine-building tools and practical daily guidance.

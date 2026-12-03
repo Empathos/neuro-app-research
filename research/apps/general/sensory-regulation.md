@@ -1068,3 +1068,103 @@
 - Query: general sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Digital slime-based sensory tool with stretch, poke, and pop interactions intended for calming breaks and sensory seeking.
+
+### NeuroAdapt ZONE
+
+- URL: https://apps.apple.com/be/app/neuroadapt-zone/id6761205914
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-25
+- Description: A companion app for neurodivergent adults to recognize patterns in energy, stimulation, recovery, and regulation.
+
+### MonkeyThrive
+
+- URL: https://github.com/Is0cre/MonkeyThrive
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Open-source nervous-system regulation app with breathing, grounding, bilateral stimulation, HRV biofeedback, somatic tools, and a privacy-focused design.[10]
+
+### NuroTok: Sensory Regulation
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Sensory-regulation app intended for people sensitive to visual, sound, or emotional triggers, including neurodivergent users.[5]
+
+### NuroTok  Official Product Page
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Provides breathing tools, soothing sounds, a reel counter, on-device content filtering, and gentle limits for selected social-media platforms.
+
+### Burble  Sensory Regulation App
+
+- URL: https://www.burbleneuro.com/page
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: A software-only sensory-regulation environment for phones, tablets, and televisions using slow visual fields and sound designed for sensory support.
+
+### Sensory Slimes
+
+- URL: https://apps.apple.com/us/app/sensory-slimes/id6754778899
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Low-stimulation digital slime and fidget activities for sensory seekers, autistic and ADHD users, and regulation or focus breaks.
+
+### NuroTok
+
+- URL: https://nurotok.co.uk/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: A sensory-regulation and digital-wellbeing app designed to help neurodivergent adults manage sensory overload and control overwhelming screen input.
+
+### NeuroDigital Support
+
+- URL: https://www.neurodigitalsupport.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: A digital support ecosystem for neurodivergent adults featuring sensory-regulation tools and the NuroTok app.
+
+### NeuroDigital Support Modules
+
+- URL: https://neurodigitalsupport.com/modules
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Official product information for NuroTok, including breathing tools, soothing sounds, reel counters, content filtering, and gentle limits for social-media platforms.
+
+### SafeStim
+
+- URL: https://apps.apple.com/us/app/safestim/id6765572751?uo=4
+- Source: perplexity-sonar
+- Condition: general
+- Support category: sensory-regulation
+- Query: general sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: An iPhone and iPad sensory app offering interactive physical, visual, and audio stimulation for self-regulation and relaxation.

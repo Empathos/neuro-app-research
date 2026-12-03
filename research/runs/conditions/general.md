@@ -1,8 +1,8 @@
 # Latest Research Run
 
 - Condition: general
-- UTC timestamp: 2026-11-24T19:14:03.963893+00:00
-- New findings: 10
+- UTC timestamp: 2026-12-03T09:10:41.658973+00:00
+- New findings: 13
 - Rejected dead links: 5
 
 ## Support Categories
@@ -10,17 +10,17 @@
 ### communication-aac
 
 - `general communication-aac neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `general communication-aac neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
+- `general communication-aac neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 
 ### executive-function
 
-- `general executive-function neurodivergent app research pass 501`: 1 new finding(s), 0 rejected dead link(s)
-- `general executive-function neurodivergent app research pass 502`: 2 new finding(s), 1 rejected dead link(s)
+- `general executive-function neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
+- `general executive-function neurodivergent app research pass 502`: 0 new finding(s), 1 rejected dead link(s)
 
 ### sensory-regulation
 
-- `general sensory-regulation neurodivergent app research pass 501`: 0 new finding(s), 1 rejected dead link(s)
-- `general sensory-regulation neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
+- `general sensory-regulation neurodivergent app research pass 501`: 1 new finding(s), 1 rejected dead link(s)
+- `general sensory-regulation neurodivergent app research pass 502`: 4 new finding(s), 0 rejected dead link(s)
 
 ### education-learning
 
@@ -29,21 +29,21 @@
 
 ### emotional-regulation
 
-- `general emotional-regulation neurodivergent app research pass 501`: 0 new finding(s), 1 rejected dead link(s)
-- `general emotional-regulation neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
+- `general emotional-regulation neurodivergent app research pass 501`: 1 new finding(s), 1 rejected dead link(s)
+- `general emotional-regulation neurodivergent app research pass 502`: 0 new finding(s), 1 rejected dead link(s)
 
 ### daily-living
 
-- `general daily-living neurodivergent app research pass 501`: 0 new finding(s), 1 rejected dead link(s)
-- `general daily-living neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
+- `general daily-living neurodivergent app research pass 501`: 1 new finding(s), 0 rejected dead link(s)
+- `general daily-living neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
 
 ### caregiver-clinician
 
-- `general caregiver-clinician neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
-- `general caregiver-clinician neurodivergent app research pass 502`: 1 new finding(s), 1 rejected dead link(s)
+- `general caregiver-clinician neurodivergent app research pass 501`: 2 new finding(s), 1 rejected dead link(s)
+- `general caregiver-clinician neurodivergent app research pass 502`: 1 new finding(s), 0 rejected dead link(s)
 
 ### accessibility-assistive-tech
 
-- `general accessibility-assistive-tech neurodivergent app research pass 501`: 2 new finding(s), 0 rejected dead link(s)
+- `general accessibility-assistive-tech neurodivergent app research pass 501`: 0 new finding(s), 0 rejected dead link(s)
 - `general accessibility-assistive-tech neurodivergent app research pass 502`: 0 new finding(s), 0 rejected dead link(s)
 

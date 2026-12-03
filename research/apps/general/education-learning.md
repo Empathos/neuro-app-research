@@ -779,16 +779,6 @@
 - Found: 2026-10-24
 - Description: Public programme hub featuring neurodiversity education initiatives, including the Brainy App and educator-oriented tools for inclusive education, IEP development, training, and collaboration between schools and families.
 
-### Type2Learn
-
-- URL: https://lablab.ai/ai-hackathons/nativebuilder-build-without-limits/type2learn/type2learn-adaptive-learning-for-every-mind
-- Source: perplexity-sonar
-- Condition: general
-- Support category: education-learning
-- Query: general education-learning neurodivergent app research pass 502
-- Found: 2026-10-24
-- Description: Accessibility-first nonprofit learning platform for neurodivergent learners, developed as a functioning product during a public hackathon.
-
 ### GitHub Neurodiversity Topic
 
 - URL: https://github.com/topics/neurodiversity?o=desc&s=stars
@@ -1008,16 +998,6 @@
 - Query: general education-learning neurodivergent app research pass 501
 - Found: 2026-11-10
 - Description: Accessibility-oriented education tools including Microsoft To Do for organization and reminders and Edge Reading View for reducing distractions and cognitive load.[1]
-
-### Enabled Learning
-
-- URL: https://apps.apple.com/jp/app/enabled-learning/id1592818973?l=en-US
-- Source: perplexity-sonar
-- Condition: general
-- Support category: education-learning
-- Query: general education-learning neurodivergent app research pass 501
-- Found: 2026-11-10
-- Description: Mobile app for neurodivergent and physically disabled college and university students, providing resource discovery and community chat.[8]
 
 ### Enara
 
@@ -1448,3 +1428,103 @@
 - Query: general education-learning neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Official Microsoft guidance covering accessibility features for dyslexia, autism, ADHD, and other cognitive disabilities, including learning tools in OneNote.
+
+### Neurodivergent Minds
+
+- URL: https://neurodivergentminds.com/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 502
+- Found: 2026-11-25
+- Description: Collection of practical learning tools, worksheets, educator resources, and a PDA-friendly home-education app for neurodivergent children.
+
+### Top 10 Assistive Technologies for Neurodivergent Learners
+
+- URL: https://www.neuronavigation.org/post/top-10-assistive-technologies-for-neurodivergent-learners
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: A public survey of text-to-speech, speech-to-text, visual scheduling, graphic organizers, writing support, AAC, and immersive learning technologies.
+
+### NeuraBloom
+
+- URL: https://www.neurabloom.ai/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: A game-based adaptive-learning platform for neurodivergent learners, focused on communication, reading, regulation skills, structured challenges, and progress tracking.
+
+### NeuroBridgeEDU
+
+- URL: https://www.neurobridgeedu.eu/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Education-focused AI tools providing on-device lecture transcription, adaptive summaries, source-linked questions, and dictation for neurodivergent and multilingual learners.[2]
+
+### Noggin
+
+- URL: https://github.com/Noggin-Labs/Noggin/blob/main/README.md
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-11-29
+- Description: Open-source adaptive learning platform designed with neurodivergent learners in mind, particularly children needing flexible and individualized educational experiences.[3]
+
+### Noggin
+
+- URL: https://github.com/NCCL-Research/Noggin
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Open research repository for an adaptive learning platform designed around flexible, accessible, and individualized experiences for neurodivergent learners.
+
+### ENA Neurodiversity Resource Hub
+
+- URL: https://ena-neurodiversity.eu/neurodiversity-resource-hub/
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: European resource hub curating practices, expert insights, and resources related to neurodiversity in higher education.
+
+### NeuroNavigation  Educational Apps for Neurodivergent Learners
+
+- URL: https://www.neuronavigation.org/post/top-10-educational-apps-for-neurodivergent-learners
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 501
+- Found: 2026-12-01
+- Description: Public overview of educational apps supporting organization, focus, communication, stress management, and self-paced learning.
+
+### Otsimo Special Education
+
+- URL: https://apps.apple.com/be/app/otsimo-special-education-1/id1084723774
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Educational game app supporting learners with autism, ADHD, learning disorders, Down syndrome, speech impairments, and other special needs.
+
+### ATB Special Education
+
+- URL: https://play.google.com/store/apps/details?id=com.hms.atbspecialedu
+- Source: perplexity-sonar
+- Condition: general
+- Support category: education-learning
+- Query: general education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Google Play learning companion intended to support special education for children with dyslexia, dysgraphia, dyscalculia, ADHD, and autism.
