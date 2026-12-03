@@ -916,3 +916,13 @@
 - Query: executive-function sensory-regulation neurodivergent app research pass 501
 - Found: 2026-11-30
 - Description: Sensory-regulation and digital-wellbeing app offering breathing tools, soothing sounds, content filtering, and gentle limits for social-media apps.
+
+### Tailo AI Reading Tool
+
+- URL: https://tailoapp.com/us/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: sensory-regulation
+- Query: executive-function sensory-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: AI-assisted academic reading tool with read-aloud and format-switching features intended to reduce overwhelm, support focus, and help neurodivergent students process research materials.

@@ -568,3 +568,23 @@
 - Query: executive-function daily-living neurodivergent app research pass 501
 - Found: 2026-11-28
 - Description: Phone-free personal organizer for the LILYGO T-LoRa Pager, designed around neurodivergent needs and portable daily organization.[3]
+
+### Executive Functioning & Daily Living Toolkit
+
+- URL: https://www.spectrumoptimalcareaba.com/resource-library
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Public resource library with worksheets and strategies for organization, time management, task initiation, daily routines, and independent living for autistic adults.[9]
+
+### WD Therapy Neurodivergent Worksheets and Tools
+
+- URL: https://www.wdtherapy.com/library
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Free worksheets and guides covering time, energy, focus, emotions, communication, values, and executive-function self-assessment.

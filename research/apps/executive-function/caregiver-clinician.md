@@ -844,3 +844,13 @@
 - Query: executive-function caregiver-clinician neurodivergent app research pass 502
 - Found: 2026-12-02
 - Description: Neurodevelopmental symptom-tracking app and web platform for patients, caregivers, physicians, and therapists, supporting data sharing, progress tracking, and care coordination.
+
+### NixIt  Executive Functioning Support
+
+- URL: https://www.adeptexec.com/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: caregiver-clinician
+- Query: executive-function caregiver-clinician neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Executive-function support for ADHD, autism, and cognitive differences, including caregiver dashboards, gentle check-ins, progress visibility, and privacy-oriented support.
