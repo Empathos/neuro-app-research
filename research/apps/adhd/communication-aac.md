@@ -1439,3 +1439,33 @@
 - Query: adhd communication-aac neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Phrase-based AAC tool for Gestalt Language Processors, with motor-planning support, calming tools, and natural speech features for neurodivergent learners.
+
+### GadAAC
+
+- URL: https://apps.apple.com/pl/app/gadaac/id6764790001
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: communication-aac
+- Query: adhd communication-aac neurodivergent app research pass 502
+- Found: 2026-11-27
+- Description: Free iPad AAC app combining picture-based communication, AI-generated tiles, visual schedules, and accessibility features for neurodivergent users.
+
+### Context-Aware AAC Academic Communication Study
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC13366527/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: communication-aac
+- Query: adhd communication-aac neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Public research article evaluating a context-aware AAC prototype with automated response options for academic communication among autistic preschool children.
+
+### Advancing AAC Through Artificial Intelligence
+
+- URL: https://conference.isaac-online.org/virtual/event/advancing-aac-through-artificial-intelligence-developing-context-aware-communication-tools-for-neurodivergent-individuals/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: communication-aac
+- Query: adhd communication-aac neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: ISAAC conference project describing ConnectAAC, an AI-powered AAC application with phrase prediction, context tagging, and adaptive responses for non-speaking and semi-speaking neurodivergent users.

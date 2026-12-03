@@ -1538,3 +1538,133 @@
 - Query: adhd executive-function neurodivergent app research pass 501
 - Found: 2026-11-24
 - Description: Public repository collection featuring ADHD-oriented tools and curated resources, including task breakdown, focus timers, Pomodoro utilities, body-doubling tools, and neurodivergent-friendly productivity projects.
+
+### Ronroo
+
+- URL: https://ronroo.com/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Psychoeducation and cognitive-behavioral coaching app designed to support decision-making, procrastination, self-regulation, and executive functioning.
+
+### ADHD Planner Pro
+
+- URL: https://apps.apple.com/us/app/adhd-planner-pro/id6819716315
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: ADHD-oriented planner with flexible scheduling, daily routines, habit tracking, and a distraction-free design intended to reduce overwhelm.
+
+### ADHD Planner Organizer Planwoo
+
+- URL: https://apps.apple.com/us/app/adhd-planner-organizer-planwoo/id6497716500
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Daily planner and organizer combining task management, habits, notes, lists, and goal-oriented routine support.
+
+### Untangle: ADHD Planner & To-Do
+
+- URL: https://apps.apple.com/us/app/untangle-adhd-planner-to-do/id6793568245
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: iPhone app that helps turn overwhelming tasks into smaller first steps, with an AI assistant for sorting and prioritization.
+
+### ADHD Planner: Mindory
+
+- URL: https://apps.apple.com/us/app/adhd-planner-mindory/id6503987647
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Planner for ADHD and autism-friendly structure, including task breakdown, reminders, habits, stress check-ins, burnout awareness, focus timers, and AI support.
+
+### Get Ready with Me
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Executive-function app for neurodivergent teens and adults that breaks routines into steps and supports transitions.
+
+### WhisperPlan
+
+- URL: https://www.whisperplan.app/productivity-for-neurodivergent
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Voice-first iOS planning app marketed for neurodivergent users and ADHD-oriented task planning.
+
+### Booost Executive Function App
+
+- URL: https://www.booosteducation.com/blog/booost-and-executive-function
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: App built around executive-function support for people with ADHD, autism, and specific learning difficulties, including planning, prioritization, task initiation, and follow-through.
+
+### Diverge - Productivity for Neurodivergent Minds
+
+- URL: https://www.getdiverge.com/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A productivity app for neurodivergent users that supports capturing thoughts, organizing tasks by energy level, and managing work with less overwhelm.[1]
+
+### NeuroFlow
+
+- URL: https://www.neuroalignpm.com/about
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A neurodivergent-focused productivity tool offering AI support, accessibility-oriented themes, and features intended for ADHD, autism, OCD, dyslexia, sensory sensitivity, and executive-function challenges.[7]
+
+### BRIEF2 Adult Version
+
+- URL: https://www.parinc.com/products/BRIEF2A
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Professional assessment of adult executive functioning and self-regulation using self-report and informant forms for ages 1899.
+
+### BRIEF2
+
+- URL: https://www.parinc.com/products/BRIEF-2
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Professional executive-function assessment for children and adolescents, with parent, teacher, and self-report forms and ADHD-related reporting options.
+
+### BDEFS-CA Independent Validation Study
+
+- URL: https://journals.sagepub.com/doi/full/10.1177/1087054719869834
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: executive-function
+- Query: adhd executive-function neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Peer-reviewed study evaluating the Barkley Deficits of Executive Functioning Scale for children and adolescents as an executive-dysfunction and ADHD screening measure.

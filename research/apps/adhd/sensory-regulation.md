@@ -1358,3 +1358,153 @@
 - Query: adhd sensory-regulation neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Public resource discussing sensory processing and toolkit-based support, with references to digital options such as the My Sensory Experiences Tool and Tappy Digital Fidget Tool.
+
+### StimTiles
+
+- URL: https://apps.apple.com/us/app/stimtiles/id6790042389
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-27
+- Description: No-pressure sensory app with calming activities, guided breathing, and gentle games for autistic or ADHD children and other sensory seekers.
+
+### Sensory Slimes
+
+- URL: https://apps.apple.com/us/app/sensory-slimes/id6754778899
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-27
+- Description: Digital slime and ASMR-style sensory play app marketed for calming breaks, focus support, and sensory regulation among autistic and ADHD users.
+
+### Burble  Sensory Regulation App
+
+- URL: https://www.burbleneuro.com/page
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: A software-only sensory-regulation platform for families, schools, and clinics that creates sensory-safe environments on phones, tablets, and televisions.
+
+### ADHD Sensory Regulator
+
+- URL: https://sensory-regulator.vercel.app/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Free web-based tool for identifying sensory profiles and receiving personalized sensory-regulation strategies.
+
+### ADHAPT: An AI Tool for Emotional Regulation
+
+- URL: https://www.csai.io/adhapt-an-ai-tool-for-emotional-regulation/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Research initiative exploring AI-generated visual and sensory environments for ADHD-related emotional dysregulation and sensory overload, with structured participant testing.
+
+### An Empirical Study of a Virtual Self-Regulation Tool for ADHD
+
+- URL: https://dl.acm.org/doi/10.1145/3800424.3800446
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-29
+- Description: Research publication describing a browser-overlay virtual fidget spinner designed to support attentional and sensory self-regulation during web-based reading.
+
+### SenseSoothe
+
+- URL: https://sensesoothe.app/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: A digital sensory toolkit with eight fidget interactions, optional haptic feedback and sounds, and a distraction-free design; built by someone with ADHD.
+
+### SenseSoothe  App Store
+
+- URL: https://apps.apple.com/us/app/sensesoothe/id6758260279
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: iPhone sensory-fidget app with tactile interactions, haptics, click sounds, light and dark themes, and no accounts, ads, or tracking.
+
+### Stuck: ADHD Energy Toolkit
+
+- URL: https://apps.apple.com/us/app/stuck-adhd-energy-toolkit/id6760963969
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: An iPhone ADHD toolkit featuring check-ins, breathing exercises, sensory cooldowns, stop alarms, and task-boundary tools.
+
+### NuroTok: Sensory Regulation
+
+- URL: https://apps.apple.com/us/app/nurotok/id6822251386
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: An iPhone sensory-regulation app intended for neurodivergent people and others sensitive to visual, sound, or emotional triggers.
+
+### Effect of a Sensory Diet Smartphone Application on ADHD Symptoms
+
+- URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10448459/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Open-access feasibility study of a sensory-diet smartphone application for children with ADHD; the app included 105 animated sensory exercises and educational content.
+
+### NuroTok: Sensory Regulation  Google Play
+
+- URL: https://play.google.com/store/apps/details?id=com.nurotok.app
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Android version combining practical sensory tools, screen-time support, and content filtering for users who find screens overwhelming.
+
+### NuroTok official product page
+
+- URL: https://neurodigitalsupport.com/nurotok
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Official product information for a sensory-regulation app aimed at autistic and ADHD adults and others affected by sensory or emotional triggers.
+
+### NeuroAdapt ZONE
+
+- URL: https://apps.apple.com/mz/app/neuroadapt-zone/id6761205914
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: An energy and stimulation tracker for autistic and ADHD adults, with check-ins, guided resets, sensory-demand reflections, and recovery tracking.
+
+### SPD Helper
+
+- URL: https://www.danielrosehill.com/projects/spd-helper/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: sensory-regulation
+- Query: adhd sensory-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: A public project providing nonjudgmental guidance and accommodation strategies for sensory-processing difficulties associated with ADHD, autism, and related neurodivergence.

@@ -1129,16 +1129,6 @@
 - Found: 2026-10-22
 - Description: AI study tool that converts notes, documents, and videos into flashcards, quizzes, and study plans, potentially reducing preparation demands for ADHD learners.
 
-### Type2Learn  Adaptive Learning for Every Mind
-
-- URL: https://lablab.ai/ai-hackathons/nativebuilder-build-without-limits/type2learn/type2learn-adaptive-learning-for-every-mind
-- Source: perplexity-sonar
-- Condition: adhd
-- Support category: education-learning
-- Query: adhd education-learning neurodivergent app research pass 502
-- Found: 2026-10-22
-- Description: Accessibility-first learning platform for neurodivergent learners with adaptive support, objective-level assessment, privacy controls, and authored fallbacks.
-
 ### NeuroPath AI  Adaptive Learning Platform
 
 - URL: https://builder.aws.com/content/3AwnvXYA2wZh1jN7WpG2FM6wgiF
@@ -1758,3 +1748,123 @@
 - Query: adhd education-learning neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: An ethical AI-powered, game-based learning platform from Spark Launch for children with ADHD and their families, with planned support for executive function and emotional regulation.
+
+### Luna
+
+- URL: https://www.booosteducation.com/products/luna
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 501
+- Found: 2026-11-27
+- Description: Revision app that converts notes into flashcards and creates responsive study schedules for ADHD and dyslexic learners using active recall and spaced repetition.
+
+### Noggin  Adaptive Learning Platform for Neurodivergent Children
+
+- URL: https://github.com/NCCL-Research/Noggin
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Open-source adaptive learning platform designed to make education more accessible, engaging, and personalized for neurodivergent children.
+
+### Accruva  ADHD Reading App
+
+- URL: https://apps.apple.com/lu/app/accruva-adhd-reading-app/id6777124533
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Reading and study app offering multiple reading modes for ADHD, dyslexia, and other neurodivergent users, with built-in AI study and accessibility tools.
+
+### Neurodivergence Resource Bank
+
+- URL: https://aldinhe.ac.uk/resource-bank/neurodivergence/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Higher-education resource bank offering materials on neurodivergence, including ADHD-focused resources for awareness, teaching, and learning-support practice.
+
+### EMPOWER Project: Digital Platform for Neurodivergent Pupils
+
+- URL: https://cordis.europa.eu/article/id/466202-how-digital-games-helped-neurodivergent-pupils-focus
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: EU-funded platform using game-based activities, teacher dashboards, and optional sensors to support children with neurodevelopmental disorders, including pupils with ADHD.
+
+### A Gamified Learning App for Children with ADHD
+
+- URL: https://dl.acm.org/doi/10.1145/3313950.3313966
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Research project describing an Android learning app covering mathematics, language, and basic hygiene, with progress tracking for parents and teachers.
+
+### ADHDvance LearnAR
+
+- URL: https://link.springer.com/content/pdf/10.1007/s44217-026-01264-9.pdf
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Exploratory university-student study combining augmented reality and generative AI to improve engagement, task management, and completion for learners with ADHD.
+
+### Adaptive Personalized Learning Interfaces with Generative AI
+
+- URL: https://dl.acm.org/doi/10.1145/3768633.3770138
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Study comparing general, manually optimized, and AI-driven learning-management interfaces for adults with ADHD, evaluating usability, user experience, and learning effectiveness.
+
+### PyPal: AI Python Tutor for ADHD Middle Schoolers
+
+- URL: https://dl.acm.org/doi/10.1145/3796496.3811785
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: AI-based Python tutoring tool designed to support middle-school students with ADHD in computing education.
+
+### Awesome Neurodivergent Learning
+
+- URL: https://github.com/allinclusivetutoring/awesome-neurodivergent-learning/blob/main/README.md
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-02
+- Description: Curated repository of open-source tools, frameworks, and resources for neurodivergent learners, educators, and parents, including executive-function and ADHD supports.
+
+### Bloom AI Notebook
+
+- URL: https://apps.apple.com/au/app/bloom-ai-notebook/id6760239059
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: AI study notebook that turns lectures, videos, and documents into organized study materials, with a stated focus on students with ADHD, dyslexia, and auditory-processing challenges.
+
+### Bloom AI Notebook
+
+- URL: https://apps.apple.com/gh/app/bloom-ai-notebook/id6760239059
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: education-learning
+- Query: adhd education-learning neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: AI study notebook that converts lectures, videos, and documents into organized study materials, with a stated focus on students with ADHD, dyslexia, and auditory-processing challenges.

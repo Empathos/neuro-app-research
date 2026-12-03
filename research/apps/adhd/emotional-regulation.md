@@ -1578,3 +1578,133 @@
 - Query: adhd emotional-regulation neurodivergent app research pass 502
 - Found: 2026-11-24
 - Description: Provides rapid support for ADHD emotional dysregulation, overwhelm, task paralysis, irritability, burnout, rejection-sensitivity spirals, and motivation crashes, with mood and regulation tracking.[7]
+
+### Verenigma for ADHD
+
+- URL: https://www.verenigma.com/for-adhd
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-27
+- Description: Emotional-clarity app for ADHD featuring emotion tracking and AI-assisted affect labeling.
+
+### ADHD - Cognitive Research
+
+- URL: https://apps.apple.com/us/app/adhd-cognitive-research/id1412022818
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-27
+- Description: Research-oriented iOS app for participating in ADHD studies involving attention, inhibition, memory, planning, and related cognitive measures.
+
+### wNDerful App
+
+- URL: https://www.wnderful.app/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-27
+- Description: Neurodivergent-focused app offering emotional-regulation, communication, connection, and community support for people including those with ADHD.
+
+### Mightier
+
+- URL: https://apps.apple.com/us/app/mightier/id1333675573
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-27
+- Description: Clinician-developed emotional-regulation program for children, including children with ADHD, using biofeedback-supported gameplay.
+
+### Rainbow of Emotions App
+
+- URL: https://rainbowofemotions.app/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-27
+- Description: Emotion-awareness and interoception tool for children, adolescents, and adults, including users with ADHD; supports identifying intensity and selecting regulation strategies.
+
+### Lenomir ADHD
+
+- URL: https://peerpush.com/p/lenomir-xdnm
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Emotional-regulation and self-reflection app designed for ADHD, neurodivergent, highly sensitive, and emotionally overwhelmed users.
+
+### Cloudflare Error 502 or 504 Documentation
+
+- URL: https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-502-504/
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Official troubleshooting guidance for 502 and 504 errors, including origin connectivity, overload, crashes, timeouts, and network failures.
+
+### MDN 502 Bad Gateway Reference
+
+- URL: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/502
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Developer documentation explaining that HTTP 502 means a gateway or proxy received an invalid response from an upstream server, with network and proxy troubleshooting considerations.
+
+### Azure App Service HTTP 502 and 503 Troubleshooting
+
+- URL: https://learn.microsoft.com/en-us/azure/app-service/troubleshoot-http-502-http-503
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Official Microsoft guidance covering long-running requests, excessive resource usage, application exceptions, monitoring, data collection, and mitigation.
+
+### Amazon CloudFront HTTP 502 Documentation
+
+- URL: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/http-502-bad-gateway.html
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Official AWS documentation describing CloudFront 502 responses caused by failure to connect to or obtain a valid response from the origin.
+
+### NeuroCoach
+
+- URL: https://apps.apple.com/us/app/neurocoach/id6778777021
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: App designed with psychology professionals to support ADHD, autism, and other neurodivergent experiences. It helps users record difficult moments, identify triggers, and choose regulation strategies.
+
+### Anchor: ADHD
+
+- URL: https://apps.apple.com/us/app/anchor-adhd/id6779025432
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: ADHD app featuring mood, energy, and motivation check-ins alongside lessons covering emotional regulation, relationships, and focus.[4]
+
+### Anchorly: ADHD Companion
+
+- URL: https://apps.apple.com/be/app/anchorly-adhd-companion/id6762073825
+- Source: perplexity-sonar
+- Condition: adhd
+- Support category: emotional-regulation
+- Query: adhd emotional-regulation neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: ADHD companion with mood and energy check-ins, RSD journaling prompts, emotional-dysregulation tracking, focus support, and habit tools.
