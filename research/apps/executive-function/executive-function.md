@@ -848,3 +848,113 @@
 - Query: executive-function executive-function neurodivergent app research pass 502
 - Found: 2026-11-14
 - Description: Repository of reusable executive-function concepts covering task decomposition, working-memory externalization, task initiation, time support, and low-capacity workflows.
+
+### Bridging the Gap: Digital CBT for Adults Managing ADHD Challenges
+
+- URL: https://pubmed.ncbi.nlm.nih.gov/41220055/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-11-20
+- Description: PubMed record for a randomized controlled trial of a CBT-informed health app for adults with ADHD, examining planning, organization, time management, executive functioning, and quality-of-life outcomes.
+
+### Diverge: ADHD Planner Todo
+
+- URL: https://apps.apple.com/it/app/diverge-adhd-planner-todo/id6747709978
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-11-23
+- Description: ADHD-focused planner addressing time blindness, executive dysfunction, energy variation, task organization, and focus mode.
+
+### FeelingsHelper Executive Functioning at Work
+
+- URL: https://feelingshelper.com/tools/executive-functioning
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 502
+- Found: 2026-11-23
+- Description: Free tool for ADHD and autistic adults that externalizes prioritization and task-management demands at work.
+
+### ExeFun
+
+- URL: https://exefun.com/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 502
+- Found: 2026-11-23
+- Description: Open-source AI-enabled cognitive-skills and executive-function training platform intended to support learners in higher education.
+
+### Saner.AI
+
+- URL: https://saner.ai/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 502
+- Found: 2026-11-23
+- Description: AI productivity and knowledge-management tool highlighted for ADHD adults and knowledge workers who need help capturing, organizing, and acting on information.
+
+### ParaCortex
+
+- URL: https://paracortexapp.com/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-11-26
+- Description: Productivity app positioned as an external executive function for ADHD and neurodivergent users.
+
+### Get Ready with Me
+
+- URL: https://play.google.com/store/apps/details?id=com.neurodivergentspace.grwm&hl=en&gl=us
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Android executive-function support app for neurodivergent teens and adults, including users with ADHD, autism, AuDHD, and anxiety.
+
+### Diverge  Productivity for Neurodivergent Minds
+
+- URL: https://www.getdiverge.com/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Productivity tool for capturing thoughts, organizing tasks by energy level, and reducing friction for neurodivergent users.
+
+### WhisperPlan
+
+- URL: https://www.whisperplan.app/productivity-for-neurodivergent
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: iOS productivity app designed around variable capacity, flexible planning, and reduced executive-function demands.
+
+### Everyday Technology Practices of Adults with ADHD
+
+- URL: https://dl.acm.org/doi/full/10.1145/3797867.3829014
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Academic research lead on neurodivergent-centered assistive technology design, discussing productivity apps, time-tracking tools, gamified interventions, and the need for stronger efficacy and user-satisfaction research.[5]
+
+### Mobile Application Research PDF: Autism and/or ADHD Daily Routines
+
+- URL: https://accessible-eu-centre.ec.europa.eu/document/download/ea710e41-61d3-4a8a-a5c7-9d9b1b242113_en?filename=SLOVENIA_REFERENCE_6_Mobile+Application.pdf&prefLang=el
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: executive-function
+- Query: executive-function executive-function neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Public research document describing development and evaluation of the Pica app, including a 14-participant pilot focused on independent daily routines, visual timing, and executive-function support.[3]

@@ -1068,3 +1068,93 @@
 - Query: executive-function communication-aac neurodivergent app research pass 502
 - Found: 2026-11-14
 - Description: Planning skill designed for ADHD brains, emphasizing time-blind-friendly estimates, dopamine-aware task design, and practical executive-function scaffolding.
+
+### Neurodivergent Visual Organization
+
+- URL: https://github.com/jeremylongshore/tons-of-skills-marketplace/blob/main/plugins/productivity/neurodivergent-visual-org/skills/neurodivergent-visual-org/SKILL.md
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 501
+- Found: 2026-11-15
+- Description: Claude Code skill for ADHD-friendly visual task breakdowns, decision trees, realistic time estimates, overwhelm detection, and focus support.
+
+### Executive Function Learner Variable
+
+- URL: https://github.com/Learning-Design-Alliance/learning-wiki/blob/main/learner-variables/executive-function.md
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 502
+- Found: 2026-11-15
+- Description: Public GitHub reference defining executive function through inhibitory control, working-memory updating, and cognitive flexibility.[5]
+
+### ADHD-OS
+
+- URL: https://github.com/LegionForge/ADHD-OS
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 502
+- Found: 2026-11-20
+- Description: Public repository for a modular personal-assistant framework focused on externalizing executive function through frictionless capture, memory, and task support.
+
+### BridgeAAC
+
+- URL: https://github.com/bridgeaac
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 502
+- Found: 2026-11-21
+- Description: Free, open-source, offline-ready augmentative and alternative communication software.
+
+### GadAAC
+
+- URL: https://apps.apple.com/tw/app/gadaac/id6764790001
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 501
+- Found: 2026-11-23
+- Description: AAC app with customizable tiles, photo-based communication, visual day plans, weekly templates, and First/Then sequences, with accessibility features for neurodivergent users.
+
+### Neuro Support
+
+- URL: https://neurosupport.co.nz/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 502
+- Found: 2026-11-28
+- Description: Externalized executive-function support for neurodivergent adults, including reminders and assistance with appointments, bills, and intended tasks.
+
+### AssistiveWare Learning Service
+
+- URL: https://www.assistiveware.com/products/assistiveware-learning-service
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 501
+- Found: 2026-11-30
+- Description: Official service combining AAC-based communication, literacy, visual supports, and executive-function tools; Micalo specifically supports working memory and executive functioning.
+
+### AutLife Apps Guide
+
+- URL: https://www.autastic.com/apps-for-your-autlife/
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 502
+- Found: 2026-11-30
+- Description: Public guide to apps supporting autistic users across social communication, sensory processing, and executive functioning, including AAC options such as Flip Writer AAC and Proloquo2Go.
+
+### Awesome Neurodivergent Learning
+
+- URL: https://github.com/allinclusivetutoring/awesome-neurodivergent-learning/blob/main/README.md
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: communication-aac
+- Query: executive-function communication-aac neurodivergent app research pass 501
+- Found: 2026-12-02
+- Description: Curated repository of tools and resources for neurodivergent learners, including executive-function study supports and digital self-management resources.

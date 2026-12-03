@@ -538,3 +538,53 @@
 - Query: executive-function daily-living neurodivergent app research pass 502
 - Found: 2026-11-14
 - Description: An AI-driven browser focus board with brain dump, task states, progress tracking, gentle deadline countdowns, reduced motion, focus mode, and non-shaming task carryover designed for executive-function and neurodivergent-friendly use.[6]
+
+### Thruday  App Store
+
+- URL: https://apps.apple.com/tt/app/thruday-visual-daily-planner/id1645552771?platform=watch
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 501
+- Found: 2026-11-20
+- Description: App Store listing for a visual planner supporting ADHD, autism, AuDHD, routines, reminders, time blindness, mood tracking, printable schedules, and supported living.
+
+### Yoodoo: ADHD Daily Planner
+
+- URL: https://apps.apple.com/us/app/yoodoo-adhd-daily-planner/id1644320094
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 502
+- Found: 2026-11-26
+- Description: ADHD-focused planner with AI task breakdown, time blocking, calendar synchronization, routines, habits, focus sessions, and app blocking.
+
+### NeuroDivergent_PDA
+
+- URL: https://github.com/chriswilson2020/NeuroDivergent_PDA
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 501
+- Found: 2026-11-28
+- Description: Phone-free personal organizer for the LILYGO T-LoRa Pager, designed around neurodivergent needs and portable daily organization.[3]
+
+### Executive Functioning & Daily Living Toolkit
+
+- URL: https://www.spectrumoptimalcareaba.com/resource-library
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 501
+- Found: 2026-12-03
+- Description: Public resource library with worksheets and strategies for organization, time management, task initiation, daily routines, and independent living for autistic adults.[9]
+
+### WD Therapy Neurodivergent Worksheets and Tools
+
+- URL: https://www.wdtherapy.com/library
+- Source: perplexity-sonar
+- Condition: executive-function
+- Support category: daily-living
+- Query: executive-function daily-living neurodivergent app research pass 502
+- Found: 2026-12-03
+- Description: Free worksheets and guides covering time, energy, focus, emotions, communication, values, and executive-function self-assessment.
